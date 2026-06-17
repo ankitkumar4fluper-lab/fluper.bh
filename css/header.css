@@ -1,0 +1,224 @@
+﻿* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+}
+
+body {
+    margin: 0;
+    min-height: 100%;
+    font-family: 'Outfit', sans-serif;
+    color: #050505;
+    background: #ffffff;
+}
+
+a {
+    text-decoration: none;
+}
+
+.imdbbioheader {
+    width: 100%;
+    background: #ffffff;
+    border-top: 1px solid #f7c6cc;
+    position: relative;
+    z-index: 20;
+}
+
+.imdbbiocontainer {
+    width: min(1166px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+.imdbbiotopbar {
+    min-height: 51px;
+    border-bottom: 1px solid #121212;
+    background: #fbfbfb;
+}
+
+.imdbbiotopbarinner {
+    min-height: 51px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.imdbbiotopbarleft,
+.imdbbiotopbarright {
+    display: flex;
+    align-items: center;
+}
+
+.imdbbiotopbarleft {
+    gap: 19px;
+}
+
+.imdbbiotopbarright {
+    gap: 48px;
+}
+
+a.imdbbiotoplink span {
+    color: #000;
+}
+
+.imdbbiotoplink i {
+    color: #f21e2e;
+}
+
+.imdbbiotoplink,
+.imdbbiophone {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+span.imdbb-ioflag img {
+    width: 37%;
+}
+
+span.imdbb-ioflag {
+    text-align: end;
+}
+
+a.imdbbiophone span {
+    color: #000;
+}
+
+.imdbbiophone {
+    gap: 12px;
+}
+
+.imdbbioicon {
+    display: inline-block;
+    flex: 0 0 auto;
+}
+
+
+/* .imdbbioflag {
+    display: inline-block;
+    width: 29px;
+    height: 22px;
+    flex: 0 0 auto;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.03);
+} */
+
+
+/* 
+.imdbbioflaguae {
+    background: linear-gradient(90deg, #f10c1c 0 33%, transparent 33%), linear-gradient(to bottom, #009a49 0 33.33%, #ffffff 33.33% 66.66%, #000000 66.66%);
+} */
+
+
+/* 
+.imdbbioflagbahrain {
+    width: 28px;
+    background: linear-gradient(120deg, #ffffff 0 8%, transparent 8% 14%, #ffffff 14% 22%, transparent 22% 28%, #ffffff 28% 36%, transparent 36% 42%, #ffffff 42% 50%, transparent 50%), #cf142b;
+} */
+
+.imdbbionavbar {
+    min-height: 96px;
+    background: #ffffff;
+}
+
+.imdbbionavbarinner {
+    min-height: 96px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 34px;
+}
+
+.imdbbiologo {
+    width: 145px;
+    min-height: 70px;
+    display: grid;
+    grid-template-columns: 52px 1fr;
+    grid-template-rows: 34px 24px;
+    align-items: center;
+    position: relative;
+    flex: 0 0 auto;
+}
+
+a.imdbbiologo img {
+    width: 129px;
+    /* margin-top: 34px; */
+}
+
+.imdbbiomenu {
+    flex: 1 1 auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 31px;
+}
+
+.imdbbionavlist {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 27px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.imdbbionavlist a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1;
+    color: #000000;
+    white-space: nowrap;
+    transition: color 160ms ease;
+}
+
+.imdbbionavlist a:hover,
+.imdbbionavlist a:focus-visible {
+    color: #ed162f;
+}
+
+.imdbbioquotebtn {
+    min-width: 194px;
+    min-height: 39px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 22px;
+    border-radius: 999px;
+    background: #f11934;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1;
+    white-space: nowrap;
+    box-shadow: 0 10px 20px rgba(241, 25, 52, 0.16);
+}
+
+.imdbbiomenutoggle {
+    width: 44px;
+    height: 40px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+    border: 0;
+    border-radius: 6px;
+    background: #f11934;
+    cursor: pointer;
+}
+
+.imdbbiomenutoggle span {
+    width: 21px;
+    height: 2px;
+    border-radius: 999px;
+    background: #ffffff;
+}

@@ -1,0 +1,3844 @@
+/* mobile app agency hero contact section css start */
+
+img,
+svg,
+video,
+iframe {
+    max-width: 100%;
+}
+
+img {
+    height: auto;
+}
+
+.imdbbioherosection {
+    position: relative;
+    min-height: 520px;
+    overflow: hidden;
+    isolation: isolate;
+    background: #111111 url("../images/imdbbio-hero-bg.png") center / cover no-repeat;
+}
+
+.imdbbioherooverlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.88) 0%, rgba(0, 0, 0, 0.7) 43%, rgba(0, 0, 0, 0.32) 100%);
+}
+
+.imdbbioherocontainer {
+    width: min(1166px, calc(100% - 72px));
+    min-height: 520px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 0.96fr) minmax(360px, 0.86fr);
+    align-items: center;
+    gap: 58px;
+    padding: 36px 0;
+}
+
+.imdbbioherocontent {
+    color: #ffffff;
+}
+
+strong {
+    font-weight: 700;
+}
+
+.imdbbioherocontent h1 {
+    max-width: 510px;
+    margin: 0 0 14px;
+    color: #ffffff;
+    font-size: 31px;
+    font-weight: 100;
+    line-height: 1.15;
+    letter-spacing: 0;
+}
+
+.red-color {
+    color: #f21e2e;
+}
+
+.imdbbioherolead,
+.imdbbioherotext {
+    max-width: 500px;
+    margin: 0 0 12px;
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.imdbbioherotext {
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.94);
+}
+
+.imdbbioheroactions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 18px 0 28px;
+}
+
+.imdbbioheroaction {
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.imdbbioheroactionprimary {
+    background: #f21e2e;
+    color: #ffffff;
+}
+
+.imdbbioheroactionoutline i {
+    margin-right: 10px;
+    font-size: 15px;
+}
+
+.imdbbioheroactionoutline {
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    color: #ffffff;
+    background: #f21e2e;
+}
+
+.imdbbioawardimage img {
+    width: clamp(360px, 46vw, 627px);
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.imdbbioawardimage {
+    width: 100%;
+    margin-top: 24px;
+}
+
+.imdbbioformcard {
+    width: 100%;
+    max-width: 486px;
+    justify-self: end;
+    padding: 24px 28px 24px;
+    border-radius: 20px;
+    background: #ffffff;
+    box-shadow: 0 24px 44px rgba(0, 0, 0, 0.28);
+}
+
+.imdbbiocontactform {
+    display: grid;
+    gap: 18px;
+}
+
+.imdbbioformhead {
+    text-align: center;
+}
+
+.imdbbioformhead h2 {
+    margin: 0 0 5px;
+    color: #111111;
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.imdbbioformhead p {
+    margin: 0;
+    color: #111111;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.imdbbioformgrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px 18px;
+}
+
+.imdbbiofield {
+    display: grid;
+    gap: 6px;
+}
+
+.imdbbiofieldfull {
+    grid-column: 1 / -1;
+}
+
+.imdbbiofield span {
+    color: #111111;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.imdbbiofield input,
+.imdbbiofield select,
+.imdbbiofield textarea {
+    width: 100%;
+    min-height: 33px;
+    border: 1px solid #d8d8d8;
+    border-radius: 4px;
+    background: #eeeeee;
+    color: #111111;
+    font: 500 12px/1.3 'Outfit', sans-serif;
+    outline: none;
+}
+
+.imdbbiofield input,
+.imdbbiofield select {
+    padding: 8px 10px;
+}
+
+.imdbbiofield textarea {
+    min-height: 92px;
+    resize: vertical;
+    padding: 10px;
+}
+
+.imdbbiofield input:focus,
+.imdbbiofield select:focus,
+.imdbbiofield textarea:focus {
+    border-color: #111111;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(17, 17, 17, 0.08);
+}
+
+.imdbbiosubmitbtn {
+    width: 90px;
+    min-height: 35px;
+    justify-self: center;
+    border: 0;
+    border-radius: 6px;
+    background: #f21e2e;
+    color: #ffffff;
+    font: 600 12px / 1 'Outfit', sans-serif;
+    cursor: pointer;
+}
+
+.imdbbioformstatus {
+    min-height: 18px;
+    margin: 0;
+    color: #255f38;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: center;
+}
+
+
+/* mobile app agency hero contact section css end */
+
+
+/* client logo owl carousel section css start */
+
+.imdbbioclientsection {
+    background: #ffffff;
+    padding: 34px 0;
+}
+
+.imdbbioclientcontainer {
+    width: min(1166px, calc(100% - 72px));
+    min-height: 76px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 277px minmax(0, 1fr);
+    align-items: center;
+    gap: 30px;
+}
+
+.imdbbioexperiencebox {
+    min-height: 76px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 13px;
+    padding: 14px 28px;
+    border-radius: 9px;
+    background: #f71932;
+    color: #ffffff;
+}
+
+.imdbbioexperiencebox strong {
+    padding-right: 15px;
+    border-right: 2px solid rgba(255, 255, 255, 0.8);
+    font-size: 52px;
+    font-weight: 500;
+    line-height: 0.95;
+    letter-spacing: 0;
+}
+
+.imdbbioexperiencebox span {
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.35;
+}
+
+.imdbbiologowindow {
+    overflow: hidden;
+    width: 100%;
+}
+
+.imdbbiologocarousel {
+    display: flex;
+    align-items: center;
+    transition: transform 450ms ease;
+    will-change: transform;
+}
+
+.imdbbiologoitem img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.imdbbiologoitem {
+    min-height: 54px;
+    flex: 0 0 20%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 24px;
+    border-right: 1px solid #a8a8a8;
+    color: #3c3c3c;
+    font-size: 29px;
+    font-weight: 800;
+    line-height: 1;
+    text-align: center;
+    white-space: nowrap;
+    filter: grayscale(1);
+}
+
+.imdbbiologoitem span {
+    display: block;
+    margin-left: 5px;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.05;
+}
+
+
+/* client logo owl carousel section css end */
+
+
+/* business growth mobile app section css start */
+
+.imdbbiogrowthsection {
+    background: #ffffff;
+    padding: 52px 0 36px;
+}
+
+.imdbbiogrowthcontainer {
+    width: min(1166px, calc(100% - 72px));
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(430px, 1fr);
+    align-items: center;
+    gap: 72px;
+}
+
+.imdbbiogrowthcontent h2 {
+    width: min(100%, 590px);
+    margin: 0 0 18px;
+    color: #000000;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: 0;
+}
+
+.imdbbiogrowthcontent h2 span,
+.imdbbiogrowthcontent p span {
+    color: #ec1d1c;
+}
+
+.imdbbiogrowthcontent p {
+    max-width: min(100%, 592px);
+    margin: 0 0 17px;
+    color: #000000;
+    font-size: 15.5px;
+    font-weight: 500;
+    line-height: 1.55;
+}
+
+.imdbbiogrowthbtn:hover {
+    background: red;
+    color: #fff;
+    transition: 0.8s;
+}
+
+.imdbbiogrowthbtn {
+    min-width: 187px;
+    min-height: 41px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 16px;
+    padding: 12px 20px;
+    border: 1px solid rgba(186, 29, 50, 0.8);
+    border-radius: 7px;
+    color: #000000;
+    background: #ffffff;
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1;
+    transition: 0.8s;
+}
+
+.imdbbiogrowthvisual {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.imdbbiogrowthvisual img {
+    width: min(100%, 555px);
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.imdbbiotaxicar {
+    position: absolute;
+    height: 22px;
+    border-radius: 16px 20px 9px 9px;
+}
+
+.imdbbiotaxiyellow {
+    width: 78px;
+    top: 118px;
+    right: 8px;
+    background: #ffc400;
+    box-shadow: inset 18px -8px 0 rgba(0, 0, 0, 0.12);
+}
+
+.imdbbiotaxiblue {
+    width: 92px;
+    bottom: 82px;
+    left: 10px;
+    background: #1e86bc;
+    box-shadow: inset 22px -9px 0 rgba(0, 0, 0, 0.16);
+}
+
+
+/* business growth mobile app section css end */
+
+
+/* about us video creative section css start */
+
+.imdbbioaboutsection {
+    background: #ffffff;
+    padding: 38px 0 36px;
+}
+
+.imdbbioaboutcontainer {
+    width: min(1166px, calc(100% - 72px));
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(420px, 0.92fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 86px;
+}
+
+.imdbbioaboutmedia {
+    min-height: 430px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+.imdbbiocertifiedbox {
+    position: relative;
+    width: 218px;
+    min-height: 168px;
+    display: grid;
+    align-content: center;
+    gap: 4px;
+    padding: 20px;
+    background: #f71932;
+    color: #ffffff;
+    z-index: 1;
+}
+
+.imdbbiocertifiedbox strong {
+    font-size: 31px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.imdbbiocertifiedbox span {
+    font-size: 31px;
+    font-weight: 800;
+    line-height: 1.18;
+}
+
+.imdbbioaboutphone {
+    width: 190px;
+    height: 405px;
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+    padding: 5px;
+    border: 4px solid #111111;
+    border-radius: 28px;
+    background: #181818;
+    box-shadow: 0 6px 0 rgba(0, 0, 0, 0.08), 0 14px 22px rgba(0, 0, 0, 0.18);
+}
+
+.imdbbioaboutphone::before {
+    content: "";
+    position: absolute;
+    top: 5px;
+    left: 50%;
+    z-index: 4;
+    width: 46px;
+    height: 8px;
+    border-radius: 999px;
+    background: #111111;
+    transform: translateX(-50%);
+}
+
+.imdbbioaboutvideo {
+    width: 100%;
+    height: 100%;
+    display: block;
+    position: relative;
+    overflow: hidden;
+    border-radius: 22px;
+    background: #000000;
+}
+
+.imdbbioaboutvideo iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border: 0;
+}
+
+.imdbbioaboutprogress span {
+    position: absolute;
+    right: -5px;
+    top: -4px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #e32b4a;
+}
+
+.imdbbioaboutcontent {
+    color: #000000;
+}
+
+.imdbbioabouteyebrow {
+    margin: 0 0 8px;
+    color: #000000;
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.imdbbioabouteyebrow span {
+    color: #ed162f;
+}
+
+.imdbbioaboutcontent h2 {
+    max-width: 560px;
+    margin: 0 0 12px;
+    color: #000000;
+    font-size: 33px;
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: 0;
+}
+
+.imdbbioaboutlead {
+    max-width: 620px;
+    margin: 0 0 20px;
+    color: #000000;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.28;
+}
+
+.imdbbioaboutstats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 42px;
+    margin: 10px 0 30px;
+}
+
+.imdbbioaboutstat {
+    display: grid;
+    grid-template-columns: 56px 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 10px;
+    align-items: center;
+}
+
+.imdbbioaboutstaticon {
+    grid-row: 1 / 3;
+    width: 56px;
+    height: 56px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    background: #f71932;
+    color: #ffffff;
+    font-size: 30px;
+}
+
+.imdbbioaboutstat strong {
+    color: #f71932;
+    font-size: 31px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.imdbbioaboutstat small {
+    color: #000000;
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.imdbbioaboutbtn:hover {
+    background: #f71932;
+    color: #fff;
+    transition: 0.8s;
+}
+
+.imdbbioaboutbtn {
+    min-width: 127px;
+    min-height: 46px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 22px;
+    border: 1px solid rgba(186, 29, 50, 0.78);
+    border-radius: 9px;
+    color: #000000;
+    background: #ffffff;
+    font-size: 14px;
+    font-weight: 800;
+    transition: 0.8s;
+}
+
+
+/* about us video creative section css end */
+
+
+/* fluper leads app development section css start */
+
+.flpleadssection {
+    background: linear-gradient(180deg, #ffffff 0%, #f4f8ff 100%);
+    padding: 23px 0 63px;
+}
+
+.flpleadscontainer {
+    width: min(1166px, calc(100% - 72px));
+    margin: 0 auto;
+}
+
+.flpleadshead {
+    text-align: center;
+}
+
+.flpleadshead h2 {
+    margin: 0;
+    color: #061124;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.22;
+    letter-spacing: 0;
+}
+
+.flpleadshead h2 span {
+    color: #f71932;
+}
+
+.flpleadshead p {
+    max-width: 700px;
+    margin: 10px auto 0;
+    color: #555;
+    font-size: 16px;
+    line-height: 23px;
+}
+
+.flpleadscards {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 43px;
+}
+
+.flpleadcard {
+    min-height: 131px;
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    gap: 13px;
+    padding: 20px 12px;
+    border-radius: 11px;
+    background: #ffffff;
+    box-shadow: 0 10px 28px rgba(8, 22, 48, 0.08);
+    text-align: center;
+}
+
+.flpleadcard i {
+    color: #f21e2e;
+    font-size: 29px;
+    line-height: 1;
+}
+
+.flpleadcard h3 {
+    margin: 0;
+    color: #292929;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.18;
+}
+
+
+/* fluper leads app development section css end */
+
+
+/* fluper services clickable tabs section css start */
+
+.flpservicessection {
+    background: #ffffff;
+    padding: 31px 0 45px;
+}
+
+.flpservicescontainer {
+    width: min(1166px, calc(100% - 72px));
+    margin: 0 auto;
+}
+
+.flpserviceshead {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 36px;
+}
+
+.flpserviceshead h2 {
+    margin: 0;
+    color: #000000;
+    line-height: 1.18;
+    letter-spacing: 0;
+    display: inline-block;
+    text-align: left;
+    margin-bottom: 30px;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.flpserviceshead h2 span {
+    display: block;
+    color: #ed162f;
+}
+
+.flpservicescontacttop {
+    min-width: 101px;
+    min-height: 31px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 0;
+    background: #ffffff;
+    font-size: 16px;
+    font-weight: 500;
+    white-space: nowrap;
+    border: 1px solid #000;
+    color: #000;
+    padding: 10px 27px;
+    border-radius: 50px;
+}
+
+.flpservicescontacttop i,
+.flpservicespanelbtn i {
+    color: #ed162f;
+    font-size: 18px;
+}
+
+.flpservicestabshell {
+    min-height: 300px;
+    display: grid;
+    grid-template-columns: 198px minmax(0, 1fr);
+    align-items: center;
+    width: 100%;
+    max-width: 1166px;
+    margin: 0 auto;
+}
+
+.flpservicestablist {
+    display: grid;
+    gap: 10px;
+    position: relative;
+    z-index: 2;
+}
+
+.flpserviceaccordionpanel {
+    display: none;
+}
+
+.flpservicestab {
+    width: 357px;
+    min-height: 60px;
+    gap: 26px;
+    text-align: left;
+    cursor: pointer;
+    transition: background 160ms ease, color 160ms ease, transform 160ms ease;
+    font-size: 29px;
+    font-weight: 500;
+    border: 2px solid #ec1d1c;
+    padding: 29px 12px;
+    border-radius: 24px;
+    line-height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.flpservicestab:hover,
+.flpservicestab:focus-visible {
+    transform: translateX(2px);
+    outline: none;
+}
+
+.flpservicestab.is-active {
+    background: #ed162f;
+    color: #ffffff;
+}
+
+.flpservicestabicon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 94px;
+    width: 94px;
+    min-height: 50px;
+    border-right: 1px solid #000000;
+    color: #000000;
+    font-size: 32px;
+}
+
+.flpservicestab.is-active .flpservicestabicon img {
+    filter: invert(1);
+}
+
+span.flpservicestabicon img {
+    width: 70px;
+    max-width: 100%;
+    height: auto;
+    max-height: 62px;
+    object-fit: contain;
+}
+
+.flpservicestab.is-active .flpservicestabicon {
+    border-right-color: rgba(255, 255, 255, 0.9);
+    color: #ffffff;
+}
+
+.flpservicestab strong,
+.flpservicestab small {
+    display: block;
+}
+
+.flpservicestab strong {
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.flpservicestab small {
+    margin-top: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.15;
+}
+
+.flpservicespanel {
+    min-height: 500px;
+    display: grid;
+    align-content: center;
+    padding: 42px 36px 28px 182px;
+    background: #eaf2ff;
+}
+
+.flpservicespanel h3 {
+    margin: 0 0 12px;
+    line-height: 1.15;
+    max-width: 660px;
+    font-size: 40px;
+    font-weight: 700;
+    color: #000;
+}
+
+.flpservicespanel p {
+    max-width: 650px;
+    margin: 0;
+    color: #20202a;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.55;
+}
+
+.flpserviceslogos {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: end;
+    gap: 30px;
+    max-width: 590px;
+    margin: 26px 0 18px;
+}
+
+.flpservicelogo {
+    display: grid;
+    justify-items: center;
+    align-items: end;
+    gap: 10px;
+    color: #000000;
+    text-align: center;
+    min-height: 112px;
+}
+
+.flpservicelogo strong {
+    color: #000000;
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.flpservicelogo img {
+    width: 86px;
+    height: 86px;
+    object-fit: contain;
+}
+
+.flpservicespanelbtn {
+    min-width: 102px;
+    min-height: 28px;
+    width: max-content;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 34px;
+    border-radius: 999px;
+    background: #ed162f;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.flpservicespanelbtn i {
+    color: #ffffff;
+}
+
+.flpserviceaccordionpanel.is-open {
+    display: none;
+}
+
+
+/* fluper services clickable tabs section css end */
+
+
+/* hire experts app developers section css start */
+
+.flphiresection {
+    position: relative;
+    overflow: hidden;
+    background: #ffffff;
+    padding: 32px 0 28px;
+}
+
+.flphiresection::before {
+    content: "";
+    position: absolute;
+    left: -28px;
+    top: 0;
+    bottom: 0;
+    width: calc((100vw - 1166px) / 2 + 100px);
+    min-width: 410px;
+    background: #ed162f;
+}
+
+.flphirecontainer {
+    position: relative;
+    z-index: 1;
+    width: min(1166px, calc(100% - 72px));
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(350px, 0.84fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 92px;
+}
+
+.flphirevisual {
+    min-height: 296px;
+    position: relative;
+}
+
+.flphireredblock {
+    position: absolute;
+    left: -34px;
+    top: -32px;
+    bottom: -28px;
+    width: 84px;
+    background: #ed162f;
+}
+
+.flphireimage {
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: min(100%, 538px);
+    height: clamp(320px, 42vw, 606px);
+    object-fit: cover;
+    object-position: center;
+}
+
+.flphirecontent {
+    max-width: 560px;
+}
+
+.flphirecontent h2 {
+    margin: 0 0 12px;
+    color: #000000;
+    letter-spacing: 0;
+    margin-bottom: 15px;
+    font-size: 38px;
+    line-height: 34px;
+    font-weight: 700;
+}
+
+.flphirecontent h2 span {
+    color: #ed162f;
+}
+
+.flphirecontent h2 small {
+    display: block;
+    margin-top: 2px;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.flphirecontent p {
+    margin: 0 0 20px;
+    color: #111111;
+    font-size: 14px;
+    line-height: 28px;
+}
+
+.flphirecontent p:last-child {
+    margin-bottom: 0;
+}
+
+.flphirecontent a {
+    color: #1769ff;
+    font-weight: 800;
+}
+
+
+/* hire experts app developers section css end */
+
+
+/* why choose fluper company section css start */
+
+.flpchoosesection {
+    background: #ffffff;
+    padding: 70px 0px;
+}
+
+.flpchoosecontainer {
+    width: min(1166px, calc(100% - 72px));
+    margin: 0 auto;
+}
+
+.flpchoosehead {
+    /* max-width: 810px; */
+    margin: 0 auto 28px;
+    text-align: center;
+}
+
+.flpchoosehead h2 {
+    margin: 0 auto;
+    color: #000000;
+    font-size: 45px;
+    font-weight: 100;
+    line-height: 1.08;
+    letter-spacing: 0;
+    margin-bottom: 30px;
+}
+
+.flpchoosehead h2 span {
+    color: #ed162f;
+}
+
+.flpchoosehead p {
+    margin: 0 auto;
+    color: #000000;
+    font-size: 16px;
+    line-height: 1.48;
+}
+
+.flpchoosebody {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 330px;
+    align-items: center;
+    gap: 58px;
+    margin: 0 auto;
+}
+
+.flpchoosepoints {
+    display: grid;
+    gap: 24px;
+}
+
+.flpchoosepoint {
+    display: grid;
+    grid-template-columns: 73px minmax(0, 1fr);
+    align-items: flex-start;
+    gap: 23px;
+}
+
+.flpchooseicon {
+    width: 73px;
+    height: 73px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    background: #f1f1f1;
+    color: #111111;
+    font-size: 37px;
+    line-height: 1;
+}
+
+.flpchooseicon i {
+    display: block;
+    color: #000000;
+    font-size: 37px;
+    line-height: 1;
+}
+
+.flpchoosepoint h3 {
+    margin: 0 0 10px;
+    color: #000000;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.flpchoosepoint p {
+    max-width: 540px;
+    margin: 0;
+    color: #000000;
+    font-size: 15.5px;
+    line-height: 1.5;
+}
+
+.flpchooselivebtn {
+    min-height: 22px;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    display: inline-block;
+    font-weight: 600;
+    margin-top: 10px;
+    font-size: 18px;
+    padding: 10px 19px;
+    text-align: center;
+    border-radius: 50px;
+    margin-bottom: 10px;
+    width: 200px;
+    margin-right: 20px;
+    border: 1px solid #fff;
+    color: #fff;
+    background: #f21e2e;
+}
+
+.flpchoosevisual {
+    justify-self: center;
+}
+
+.flpchooseimage {
+    display: block;
+    width: min(100%, 357px);
+    height: clamp(300px, 42vw, 519px);
+    object-fit: cover;
+    object-position: center;
+    border-radius: 150px 150px 8px 8px;
+}
+
+
+/* why choose fluper company section css end */
+
+
+/* app development process section css start */
+
+.flpprocesssection {
+    background: #fafafa;
+    padding: 40px 0 50px;
+}
+
+.flpprocesscontainer {
+    width: min(1166px, calc(100% - 72px));
+    margin: 0 auto;
+}
+
+.flpprocesshead {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.flpprocesshead h2 {
+    margin: 0 0 14px;
+    color: #000000;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: 0;
+}
+
+.flpprocesshead h2 span {
+    color: #ed162f;
+}
+
+.flpprocesshead p {
+    margin: 0;
+    color: #5b6070;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.45;
+}
+
+.flpprocesscards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.flpprocesscard {
+    min-height: 234px;
+    position: relative;
+    display: grid;
+    align-content: start;
+    justify-items: center;
+    padding: 17px 12px 42px;
+    border: 1px solid #e6dfdf;
+    border-radius: 13px;
+    background: #fffafa;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+    text-align: center;
+}
+
+span.flpprocessicon img {
+    width: 64%;
+}
+
+.flpprocessicon {
+    width: 78px;
+    height: 78px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+    border-radius: 50%;
+    background: #f70f18;
+    color: #ffffff;
+    font-size: 34px;
+}
+
+.flpprocesscard h3 {
+    margin: 0 0 12px;
+    color: #111111;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+.flpprocesscard p {
+    max-width: 230px;
+    margin: 0;
+    color: #111111;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+.flpprocessarrow {
+    position: absolute;
+    left: 50%;
+    bottom: -18px;
+    width: 38px;
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #f70f18;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #000000;
+    font-size: 17px;
+    transform: translateX(-50%);
+}
+
+
+/* app development process section css end */
+
+
+/* awards and benefits section css start */
+
+.flpawardssection {
+    background: #ffffff;
+    padding: 32px 0 38px;
+}
+
+.flpawardscontainer {
+    width: min(1166px, calc(100% - 72px));
+    margin: 0 auto;
+}
+
+.flpawardshead {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.flpawardshead h2 {
+    margin: 0 0 8px;
+    color: #000000;
+    font-size: 45px;
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.flpawardshead h2 span {
+    color: #ed162f;
+}
+
+.flpawardshead p {
+    margin: 0;
+    color: #000000;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.flpawardsbody {
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(420px, 1fr);
+    align-items: center;
+    gap: 52px;
+}
+
+.flpawardsvisual {
+    min-height: 318px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.flpawardsring {
+    position: absolute;
+    left: -76px;
+    top: -58px;
+    width: 172px;
+    height: 162px;
+    border: 36px solid rgba(237, 22, 47, 0.12);
+    border-radius: 50%;
+}
+
+.flpawardsimage {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: min(100%, 597px);
+    height: clamp(280px, 40vw, 498px);
+    object-fit: cover;
+    object-position: center;
+    border-radius: 34px;
+}
+
+.flpawardscontent h3 {
+    margin: 0 0 11px;
+    color: #000000;
+    font-size: 45px;
+    font-weight: 800;
+    line-height: 1.28;
+}
+
+.flpawardscontent h3 span,
+.flpawardscontent h3 strong {
+    color: #ed162f;
+}
+
+.flpawardscontent p {
+    max-width: 520px;
+    margin: 0 0 18px;
+    color: #000000;
+    font-size: 15px;
+    /* font-weight: 500; */
+    line-height: 1.45;
+}
+
+.flpawardsgrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: 18px;
+}
+
+.flpawardsitem {
+    min-height: 128px;
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    gap: 7px;
+    padding: 12px 12px;
+    border-left: 0;
+    border-right: 0;
+    text-align: center;
+}
+
+.flpawardsitem:nth-child(3n+2) {
+    border-left: 1px solid #cccccc;
+    border-right: 1px solid #cccccc;
+}
+
+.flpawardsitem i {
+    color: #ed162f;
+    font-size: 27px;
+    margin-bottom: 16px;
+}
+
+.awards_stats img {
+    width: 25%;
+    margin-bottom: 16px;
+}
+
+.flpawardsitem strong {
+    color: #000000;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.1;
+}
+
+.flpawardsitem span {
+    color: #000000;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.25;
+}
+
+
+/* awards and benefits section css end */
+
+
+/* fluper comparison table section css start */
+
+.flpcomparesection {
+    background: #ffffff;
+    padding: 18px 0 35px;
+}
+
+.flpcomparecontainer {
+    width: min(1166px, calc(100% - 72px));
+    margin: 0 auto;
+}
+
+.flpcomparecontainer h2 {
+    margin: 0 0 27px;
+    color: #000000;
+    text-align: center;
+    font-size: 45px;
+    font-weight: 700;
+    line-height: 1.18;
+    letter-spacing: 0;
+}
+
+.flpcomparecontainer h2 span {
+    color: #ed162f;
+}
+
+.flpcomparetablewrap {
+    width: min(100%, 1083px);
+    margin: 0px auto;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: rgba(0, 0, 0, 0.04) 0px 8px 18px;
+}
+
+.flpcomparetable {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    table-layout: fixed;
+    color: #0d1423;
+    font-size: 11px;
+}
+
+.flpcomparetable th,
+.flpcomparetable td {
+    padding: 25px 14px;
+    vertical-align: middle;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.flpcomparetable thead th {
+    background: #f21a1f;
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.flpcomparetable thead th:first-child {
+    text-align: left;
+}
+
+.flpcomparetable thead th:nth-child(2) {
+    background: #ffe9e9;
+    color: #f21a1f;
+}
+
+.flpcomparetable th:first-child,
+.flpcomparetable td:first-child {
+    width: 30%;
+    font-weight: 600;
+    text-align: left;
+    font-size: 13px;
+}
+
+.flpcomparetable th:nth-child(2),
+.flpcomparetable td:nth-child(2) {
+    width: 42%;
+    border-left: 2px solid #f21a1f;
+    border-right: 2px solid #f21a1f;
+    background: #ffe9e9;
+    color: #f21a1f;
+    font-weight: 600;
+    text-align: center;
+    font-size: 13px;
+}
+
+.flpcomparetable th:nth-child(3),
+.flpcomparetable td:nth-child(3) {
+    width: 28%;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.flpcomparetable tbody tr:nth-child(even) td:first-child,
+.flpcomparetable tbody tr:nth-child(even) td:nth-child(3) {
+    background: #fff9f9;
+}
+
+.flpcomparetable tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+
+/* fluper comparison table section css end */
+
+
+/* rave app owl carousel section css start */
+
+.flpravesection {
+    position: relative;
+    overflow: hidden;
+    background: #ffdd00;
+    padding: 25px 0 32px;
+    transition: background 250ms ease;
+}
+
+.flpravecontainer {
+    width: min(1166px, calc(100% - 72px));
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+.flpravehead {
+    background: #ffffff;
+    color: #000000;
+    padding: 36px 24px 54px;
+    text-align: center;
+}
+
+.flpravehead h2 {
+    margin: 0 0 20px;
+    color: #000000;
+    font-size: 45px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.flpravehead h2 span {
+    color: #f21a1f;
+}
+
+.flpravehead p {
+    max-width: 1120px;
+    margin: 0 auto;
+    color: #000000;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.45;
+}
+
+.flpravecarousel {
+    position: relative;
+    overflow: hidden;
+}
+
+.flpraveslide {
+    display: none;
+    grid-template-columns: minmax(0, 0.95fr) minmax(410px, 0.88fr);
+    align-items: center;
+    min-height: 344px;
+    gap: 38px;
+}
+
+.flpraveslide.is-active {
+    display: grid;
+}
+
+.flpravecontent {
+    position: relative;
+    z-index: 2;
+    padding-left: 6px;
+}
+
+.flpravelogo {
+    margin: 0 0 12px;
+    color: #000000;
+    font-size: 60px;
+    font-weight: 900;
+    line-height: 0.9;
+    letter-spacing: 0;
+}
+
+.flpravelogo img {
+    max-width: min(100%, 190px);
+    height: auto;
+    object-fit: contain;
+}
+
+.flpravebadge.flpravebadge-x {
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+p.flpravetext.flpravetext-y {
+    color: #fff;
+}
+
+.flpravebadge {
+    width: fit-content;
+    max-width: 100%;
+    margin-bottom: 18px;
+    padding: 9px 13px;
+    border: 2px solid #000000;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.22);
+    color: #000000;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.flpravetext {
+    max-width: 455px;
+    margin: 0 0 17px;
+    color: #000000;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.65;
+}
+
+.flpraveawards img {
+    width: 100%;
+}
+
+.flpravestats {
+    width: min(100%, 583px);
+    margin-bottom: 24px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    overflow: hidden;
+    border-radius: 6px;
+    background: #ffffff;
+}
+
+.flpravestat {
+    min-height: 109px;
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    gap: 5px;
+    padding: 15px 12px;
+    color: #000000;
+    text-align: center;
+}
+
+.flpravestat+.flpravestat {
+    border-left: 1px solid #000000;
+}
+
+.flpravestat i {
+    color: #f21a1f;
+    font-size: 30px;
+}
+
+.flpravestat strong {
+    color: #000000;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.flpravestat span {
+    color: #000000;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.flpraveapps {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.flpraveappbtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+}
+
+.flpraveappbtn img {
+    width: auto;
+    height: 42px;
+    display: block;
+    object-fit: contain;
+}
+
+.flpravevisual {
+    position: relative;
+    min-height: 330px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+
+.flpravevisual::before {
+    content: "";
+    position: absolute;
+    right: 92px;
+    top: 92px;
+    width: 34px;
+    height: 52px;
+    border-radius: 8px 8px 14px 14px;
+    background: linear-gradient(180deg, #fff8ee, #ffb694);
+    transform: rotate(-12deg);
+    box-shadow: inset 0 -9px 0 rgba(239, 37, 45, 0.35);
+}
+
+.flpraveimage {
+    position: relative;
+    z-index: 2;
+    width: min(100%, 455px);
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.flpravearrow {
+    position: absolute;
+    top: 50%;
+    z-index: 5;
+    width: 46px;
+    height: 46px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #f21a1f;
+    border-radius: 50%;
+    background: #f21a1f;
+    color: #ffffff;
+    cursor: pointer;
+    transform: translateY(-50%);
+    transition: background 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.flpravearrow:hover,
+.flpravearrow:focus-visible {
+    background: #ffffff;
+    color: #f21a1f;
+    outline: none;
+    transform: translateY(-50%) scale(1.05);
+}
+
+.flpravearrowprev {
+    left: -50px;
+}
+
+.flpravearrownext {
+    right: -50px;
+}
+
+.flpravearrow i {
+    font-size: 18px;
+    line-height: 1;
+}
+
+.flpravedots {
+    position: absolute;
+    right: 16px;
+    bottom: 8px;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.flpravedot {
+    width: 10px;
+    height: 10px;
+    padding: 0;
+    border: 1px solid #000000;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+}
+
+.flpravedot.is-active {
+    background: #f21a1f;
+    border-color: #f21a1f;
+}
+
+
+/* rave app owl carousel section css end */
+
+
+/* our clients gallery section css start */
+
+.flpclientssection {
+    background: #ffffff;
+    padding: 28px 0 34px;
+}
+
+.flpclientscontainer {
+    width: min(1166px, calc(100% - 72px));
+    margin: 0 auto;
+}
+
+.flpclientshead {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.flpclientshead h2 {
+    margin: 0 0 12px;
+    color: #000000;
+    font-size: 45px;
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: 0;
+}
+
+.flpclientshead h2 span {
+    color: #ed162f;
+}
+
+.flpclientshead p {
+    margin: 0 auto;
+    color: #1f2a3a;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.35;
+}
+
+.flpclientsgallery {
+    width: min(100%, 1180px);
+    margin: 0 auto;
+}
+
+.flpclientsimage {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+
+/* our clients gallery section css end */
+
+
+/* startups marquee logo section css start */
+
+.flpstartupsection {
+    position: relative;
+    overflow: hidden;
+    background: #ffffff;
+    min-height: 456px;
+    padding: 54px 0 52px;
+}
+
+.flpstartupsection::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.36), rgba(255, 255, 255, 0.46)), url("https://cdn.fluper.bh/2026/03/building_bg.webp") center bottom / cover no-repeat;
+    opacity: 1;
+}
+
+.flpstartupsection::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 95px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0), #ffffff);
+}
+
+.flpstartupcontainer {
+    position: relative;
+    z-index: 1;
+    width: min(1166px, calc(100% - 72px));
+    margin: 0 auto;
+}
+
+.flpstartuphead {
+    margin-bottom: 48px;
+    text-align: center;
+}
+
+.flpstartuphead h2 {
+    margin: 0 0 16px;
+    color: #000000;
+    font-size: 44px;
+    font-weight: 800;
+    line-height: 1.16;
+    letter-spacing: 0;
+}
+
+.flpstartuphead h2 span {
+    color: #ed162f;
+}
+
+.flpstartuphead p {
+    margin: 0;
+    color: #222a34;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+.flpstartupmarqueewrap {
+    display: grid;
+    gap: 42px;
+    overflow: hidden;
+}
+
+.flpstartupmarquee {
+    width: 100%;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000000 9%, #000000 91%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000000 9%, #000000 91%, transparent);
+}
+
+.flpstartuplogotrack {
+    width: max-content;
+    display: flex;
+    align-items: center;
+    gap: 68px;
+    animation: flpstartupleft 46s linear infinite;
+}
+
+.flpstartupmarqueetwo .flpstartuplogotrack {
+    animation-name: flpstartupright;
+    animation-duration: 50s;
+}
+
+.flpstartupmarquee:hover .flpstartuplogotrack {
+    animation-play-state: paused;
+}
+
+.flpstartuplogo img {
+    width: 100%;
+    height: 76px;
+    object-fit: contain;
+}
+
+.flpstartuplogo {
+    width: 238px;
+    min-width: 238px;
+    min-height: 92px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #1e2b3a;
+    font-size: 31px;
+    font-weight: 800;
+    line-height: 1;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.flpstartuplogotti {
+    color: #7a7a7a;
+    font-family: Georgia, serif;
+    font-size: 31px;
+    font-weight: 500;
+}
+
+.flpstartuplogoram {
+    color: #3a3430;
+    font-size: 34px;
+    font-weight: 500;
+}
+
+.flpstartuplogocable {
+    color: #2d2d2d;
+    font-size: 25px;
+}
+
+.flpstartuplogosicli {
+    color: #343434;
+    font-size: 28px;
+}
+
+.flpstartuplogoseen {
+    color: #333333;
+    font-size: 38px;
+}
+
+.flpstartuplogoedge {
+    color: #0b4d80;
+    font-size: 34px;
+}
+
+@keyframes flpstartupleft {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes flpstartupright {
+    from {
+        transform: translateX(-50%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+
+/* startups marquee logo section css end */
+
+
+/* faq accordion section css start */
+
+.flpfaqsection {
+    background: #ffffff;
+    padding: 34px 0 32px;
+}
+
+.flpfaqcontainer {
+    width: min(1166px, calc(100% - 72px));
+    margin: 0 auto;
+}
+
+.flpfaqcontainer h2 {
+    margin: 0 0 62px;
+    color: #000000;
+    text-align: center;
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: 0;
+}
+
+.flpfaqcontainer h2 span {
+    color: #ed162f;
+}
+
+.flpfaqgrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 20px;
+}
+
+.flpfaqcolumn {
+    border: 1px solid #d6d6d6;
+    border-radius: 2px;
+    background: #ffffff;
+}
+
+.flpfaqitem+.flpfaqitem {
+    border-top: 1px solid #d6d6d6;
+}
+
+.flpfaqquestion {
+    width: 100%;
+    min-height: 76px;
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr) 20px;
+    align-items: center;
+    gap: 18px;
+    padding: 17px 27px 17px 31px;
+    border: 0;
+    background: #ffffff;
+    color: #000000;
+    text-align: left;
+    cursor: pointer;
+}
+
+img.imgcslhm {
+    width: 24px;
+    background: #ec1d1c;
+    padding: 5px;
+    margin-right: 24px;
+}
+
+.flpfaqquestion strong {
+    color: #000000;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.flpfaqchevron {
+    color: #000000;
+    font-size: 13px;
+    transition: transform 0.65s ease;
+}
+
+.flpfaqanswer {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.85s ease, opacity 0.55s ease;
+}
+
+.flpfaqanswer p {
+    margin: 0;
+    padding: 0 72px;
+    color: #313131;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.55;
+    transition: padding-bottom 0.85s ease;
+}
+
+.flpfaqitem.is-open .flpfaqanswer {
+    opacity: 1;
+}
+
+.flpfaqitem.is-open .flpfaqanswer p {
+    padding-bottom: 18px;
+}
+
+.flpfaqitem.is-open .flpfaqchevron {
+    transform: rotate(180deg);
+}
+
+
+/* faq accordion section css end */
+
+
+/* client testimonial owl carousel section css start */
+
+.flptestimonialsection {
+    background: #ffffff;
+    padding: 8px 0 28px;
+    overflow: hidden;
+}
+
+.flptestimonialcontainer {
+    width: min(1166px, calc(100% - 72px));
+    margin: 0 auto;
+}
+
+.flptestimonialcontainer h2 {
+    position: relative;
+    margin: 0 0 60px;
+    color: #000000;
+    text-align: center;
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: 0;
+}
+
+.flptestimonialcontainer h2 span {
+    color: #ed162f;
+}
+
+.flptestimonialcontainer h2::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -25px;
+    width: 386px;
+    height: 10px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #ed162f 0%, #ed162f 58%, rgba(237, 22, 47, 0.78) 78%, rgba(237, 22, 47, 0) 100%);
+    clip-path: polygon(0 32%, 54% 0, 100% 50%, 55% 66%, 0 100%);
+    transform: translateX(-50%) rotate(-1deg);
+}
+
+.flptestimonialslider {
+    overflow: hidden;
+    padding: 0 2px 56px;
+}
+
+.flptestimonialtrack {
+    display: flex;
+    gap: 46px;
+    transition: transform 0.45s ease;
+    will-change: transform;
+}
+
+.flptestimonialcard {
+    position: relative;
+    flex: 0 0 calc((100% - 92px) / 3);
+    min-height: 286px;
+    padding: 26px 24px 78px;
+    border: 1px solid #e0e0e0;
+    border-radius: 7px;
+    background: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.16);
+    text-align: center;
+}
+
+.flptestimoniallogo {
+    position: relative;
+    min-height: 56px;
+    margin: 0 auto 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #374151;
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1;
+    text-transform: capitalize;
+}
+
+.flptestimoniallogo img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.flptestimoniallogo::after {
+    content: attr(data-reflect);
+    position: absolute;
+    left: 50%;
+    top: 33px;
+    color: inherit;
+    opacity: 0.12;
+    transform: translateX(-50%) scaleY(-1);
+}
+
+.flptestimoniallogobinghatti {
+    color: #777777;
+    font-size: 25px;
+}
+
+.flptestimoniallogobinghatti::before {
+    content: "";
+    width: 54px;
+    height: 22px;
+    margin-right: 9px;
+    border-top: 5px solid #777777;
+    border-bottom: 5px solid #777777;
+    transform: skewX(-22deg);
+}
+
+.flptestimoniallogomas {
+    color: #25346d;
+    font-size: 22px;
+}
+
+.flptestimoniallogomas::before {
+    content: "M";
+    margin-right: 10px;
+    color: #25346d;
+    font-size: 50px;
+    line-height: 0.75;
+}
+
+.flptestimoniallogocareem {
+    color: #3ebf5f;
+    font-size: 39px;
+    text-transform: none;
+}
+
+.flptestimoniallogoram {
+    color: #4b3d38;
+    font-size: 30px;
+}
+
+.flptestimoniallogoabudhabi {
+    color: #171a7c;
+    flex-direction: column;
+    font-size: 22px;
+}
+
+.flptestimoniallogoabudhabi::before {
+    content: "";
+    width: 112px;
+    height: 14px;
+    border-top: 6px solid #efe323;
+    border-radius: 50%;
+}
+
+.flptestimoniallogodut {
+    color: #333333;
+    font-size: 46px;
+    text-transform: none;
+}
+
+img.app-owner {
+    width: min(100%, 230px);
+    max-height: 74px;
+    object-fit: contain;
+    margin: auto;
+    display: block;
+    margin-bottom: 0px;
+}
+
+.flptestimoniallogojob {
+    color: #4a5563;
+    font-size: 41px;
+}
+
+.flptestimonialcard p {
+    margin: 0 auto 35px;
+    color: #000000;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.flptestimonialstars {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    color: #ff8d22;
+    font-size: 20px;
+    letter-spacing: 0;
+}
+
+.flptestimonialprofile {
+    position: absolute;
+    left: 50%;
+    bottom: -84px;
+    width: 100%;
+    display: grid;
+    justify-items: center;
+    transform: translateX(-50%);
+}
+
+img.clint-img {
+    position: absolute;
+    width: clamp(68px, 7vw, 100px) !important;
+    height: clamp(68px, 7vw, 100px);
+    object-fit: cover;
+    bottom: 88px;
+    border-radius: 50%;
+    padding: 5px;
+    border: 2px solid #000;
+    left: 36%;
+    background: #fff;
+}
+
+.flptestimonialavatar {
+    width: 63px;
+    height: 63px;
+    margin-bottom: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid #ffffff;
+    outline: 2px solid #111111;
+    border-radius: 50%;
+    color: #ffffff;
+    font-size: 0;
+    font-weight: 800;
+    text-transform: uppercase;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.16);
+}
+
+.flptestimonialprofile strong {
+    margin-bottom: 7px;
+    color: #ed162f;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.flptestimonialprofile em {
+    color: #000000;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.flptestimonialdots {
+    margin-top: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.flptestimonialdot {
+    width: 8px;
+    height: 8px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #c8c8c8;
+    cursor: pointer;
+}
+
+.flptestimonialdot.is-active {
+    background: #8d8d8d;
+}
+
+
+/* client testimonial owl carousel section css end */
+
+
+/* app showcase contact form section css start */
+
+.flpconnectsection {
+    background: #ffffff;
+    padding: 34px 0 44px;
+}
+
+.flpconnectcontainer {
+    width: min(1166px, calc(100% - 72px));
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(390px, 0.95fr);
+    align-items: center;
+    gap: 52px;
+}
+
+.flpconnectvisual img {
+    width: 100%;
+}
+
+.flpconnectvisual {
+    position: relative;
+    min-height: 405px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.flpconnectcircle {
+    position: absolute;
+    inset: 24px 60px 24px 28px;
+    border: 14px solid rgba(0, 0, 0, 0.045);
+    border-radius: 50%;
+}
+
+.flpconnectcard {
+    position: absolute;
+    min-width: 178px;
+    min-height: 78px;
+    display: grid;
+    align-content: center;
+    padding: 13px 14px 13px 72px;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.09);
+    color: #000000;
+}
+
+.flpconnectcard::before {
+    content: "";
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    transform: translateY(-50%);
+}
+
+.flpconnectcard span {
+    position: absolute;
+    left: 72px;
+    top: -15px;
+    padding: 5px 9px;
+    border-radius: 4px;
+    background: #f31b25;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.flpconnectcard strong {
+    color: #000000;
+    font-size: 23px;
+    font-weight: 900;
+    line-height: 1.05;
+}
+
+.flpconnectcard em {
+    margin-top: 3px;
+    color: #000000;
+    font-size: 11px;
+    font-style: normal;
+    font-weight: 700;
+}
+
+.flpconnectcardtalabat {
+    left: 22px;
+    top: 46px;
+}
+
+.flpconnectcardtalabat::before {
+    background: #ff5a00;
+}
+
+.flpconnectcardtalabat::after {
+    content: "t";
+    position: absolute;
+    left: 30px;
+    top: 50%;
+    color: #ffffff;
+    font-size: 41px;
+    font-weight: 900;
+    transform: translateY(-55%);
+}
+
+.flpconnectcardtubi {
+    right: 38px;
+    top: 88px;
+}
+
+.flpconnectcardtubi span {
+    background: #c32293;
+}
+
+.flpconnectcardtubi::before {
+    background: #050505;
+}
+
+.flpconnectcardtubi::after {
+    content: "t";
+    position: absolute;
+    left: 30px;
+    top: 50%;
+    color: #f21a1f;
+    font-size: 38px;
+    font-weight: 900;
+    transform: translateY(-53%);
+}
+
+.flpconnectcardbinghatti {
+    left: 20px;
+    top: 164px;
+}
+
+.flpconnectcardbinghatti span {
+    background: #111111;
+}
+
+.flpconnectcardbinghatti::before {
+    background: #000000;
+}
+
+.flpconnectcardmas {
+    right: 36px;
+    top: 220px;
+}
+
+.flpconnectcardmas span {
+    background: #27346d;
+}
+
+.flpconnectcardmas::before {
+    background: #27346d;
+}
+
+.flpconnectcardmas::after {
+    content: "M";
+    position: absolute;
+    left: 23px;
+    top: 50%;
+    color: #ffffff;
+    font-size: 38px;
+    font-weight: 900;
+    transform: translateY(-52%);
+}
+
+.flpconnectcarddubizzle {
+    left: 25px;
+    bottom: 38px;
+}
+
+.flpconnectcarddubizzle span {
+    background: #f21a1f;
+}
+
+.flpconnectcarddubizzle::before {
+    background: linear-gradient(135deg, #f21a1f 0 50%, #111111 50% 100%);
+}
+
+.flpconnectcardbitaksi {
+    right: 28px;
+    bottom: 31px;
+}
+
+.flpconnectcardbitaksi span {
+    background: #ffd400;
+    color: #000000;
+}
+
+.flpconnectcardbitaksi::before {
+    background: #ffd400;
+}
+
+.flpconnectcardbitaksi::after {
+    content: "\f1b9";
+    position: absolute;
+    left: 27px;
+    top: 50%;
+    color: #000000;
+    font-family: "Font Awesome 6 Free";
+    font-size: 25px;
+    font-weight: 900;
+    transform: translateY(-50%);
+}
+
+.flpconnectform {
+    min-height: 380px;
+    padding: 25px 31px 26px;
+    border: 2px solid #000000;
+    border-radius: 31px;
+    background: #ffffff;
+    text-align: center;
+}
+
+.flpconnectform h2 {
+    margin: 0 0 7px;
+    color: #ed162f;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.flpconnectform p {
+    margin: 0 0 18px;
+    color: #000000;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.25;
+}
+
+.flpconnectfields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 16px;
+    text-align: left;
+}
+
+.flpconnectfields label {
+    display: grid;
+    gap: 7px;
+}
+
+.flpconnectfields span {
+    color: #000000;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.flpconnectfields input,
+.flpconnectfields select,
+.flpconnectfields textarea {
+    width: 100%;
+    border: 0;
+    border-radius: 5px;
+    background: #e8e8e8;
+    color: #000000;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 500;
+    outline: none;
+}
+
+.flpconnectfields input,
+.flpconnectfields select {
+    height: 31px;
+    padding: 0 10px;
+}
+
+.flpconnectfields textarea {
+    min-height: 88px;
+    resize: vertical;
+    padding: 12px 10px;
+}
+
+.flpconnectmessage {
+    grid-column: 1 / -1;
+}
+
+.flpconnectform button {
+    min-width: 84px;
+    height: 34px;
+    margin-top: 16px;
+    border: 0;
+    border-radius: 6px;
+    background: #ed162f;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.flpconnectstatus {
+    min-height: 16px;
+    margin-top: 8px;
+    color: #ed162f;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+/* app showcase contact form section css end */
+
+
+/* footer section css start */
+
+.flpfooter {
+    position: relative;
+    overflow: hidden;
+    background: #0f0f0f;
+    color: #ffffff;
+}
+
+.flpfooter::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(rgba(0, 0, 0, 0.84), rgba(0, 0, 0, 0.86)), url("../images/imdbbio-hero-bg.png") center / cover no-repeat;
+    opacity: 0.9;
+}
+
+.flpfootercontainer {
+    position: relative;
+    z-index: 1;
+    width: min(1166px, calc(100% - 72px));
+    margin: 0 auto;
+}
+
+.flpfootertop {
+    position: relative;
+    z-index: 1;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.72);
+}
+
+.flpfootertopinner {
+    min-height: 104px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.flpfootercontactcard {
+    display: grid;
+    grid-template-columns: 54px auto;
+    grid-template-rows: auto auto;
+    align-items: center;
+    column-gap: 13px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.flpfootercontactcard span {
+    grid-row: 1 / 3;
+    width: 46px;
+    height: 46px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    background: #ed162f;
+    color: #ffffff;
+    font-size: 25px;
+}
+
+.flpfootercontactcard em {
+    color: #ffffff;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.flpfootercontactcard strong {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.flpfootermain {
+    position: relative;
+    z-index: 1;
+    padding: 34px 0 31px;
+}
+
+.flpfootergrid {
+    display: grid;
+    grid-template-columns: minmax(270px, 1.24fr) minmax(120px, 0.55fr) minmax(225px, 0.9fr) minmax(220px, 0.8fr);
+    gap: 56px;
+}
+
+.flpfooterlogo img {
+    display: block;
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.flpfooterlogo {
+    width: 220px;
+    min-height: auto;
+    margin-bottom: 22px;
+    display: flex;
+    align-items: center;
+}
+
+.flpfooterlogo span {
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.flpfooterlogo span::first-letter {
+    color: #ed162f;
+}
+
+.flpfooterlogo strong {
+    color: #ed162f;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.flpfooterlogo em {
+    grid-column: 1 / -1;
+    width: fit-content;
+    padding: 4px 8px;
+    border-radius: 3px;
+    background: #ffffff;
+    color: #000000;
+    font-size: 11px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.flpfooterbrand p {
+    max-width: 335px;
+    margin: 0 0 8px;
+    color: #ffffff;
+    font-size: 12px;
+    line-height: 1.45;
+}
+
+.flpfooterbrand h3 {
+    margin: 0 0 11px;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.flpfooterbrand h3 span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 21px;
+    margin-left: 4px;
+    padding: 2px 7px;
+    border-radius: 5px;
+    background: #ed162f;
+    color: #ffffff;
+    font-size: 10px;
+}
+
+.flpfooterbrand address {
+    display: flex;
+    gap: 11px;
+    margin: 0;
+    color: #ffffff;
+    font-style: normal;
+    font-size: 12px;
+    line-height: 1.45;
+}
+
+.flpfooterbrand address i {
+    width: 32px;
+    height: 32px;
+    flex: 0 0 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #ed162f;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.flpfooterlinks h4,
+.flpfootersocial h4 {
+    margin: 22px 0 12px;
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.flpfooterlinks {
+    display: flex;
+    flex-direction: column;
+}
+
+.flpfooterlinks a,
+.flpfooterpolicy {
+    width: fit-content;
+    margin-bottom: 11px;
+    color: #ffffff;
+    font-size: 12px;
+    line-height: 1.1;
+    text-decoration: none;
+}
+
+.flpfooterphone {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin: 24px 0 8px;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.flpfooterphone i {
+    width: 29px;
+    height: 29px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #ed162f;
+    color: #ffffff;
+    font-size: 13px;
+}
+
+.flpfootericons {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin: 0 0 18px;
+}
+
+.flpfootericons a {
+    width: 24px;
+    height: 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #ffffff;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.flpfootericons a:nth-child(1) {
+    background: #4267b2;
+}
+
+.flpfootericons a:nth-child(2) {
+    background: #000000;
+}
+
+.flpfootericons a:nth-child(3) {
+    background: #0a66c2;
+}
+
+.flpfootericons a:nth-child(4) {
+    background: #ff0000;
+}
+
+.flpfootericons a:nth-child(5) {
+    background: radial-gradient(circle at 30% 30%, #ffd600, #ff0069 45%, #7638fa);
+}
+
+.flpfootersocial {
+    display: flex;
+    flex-direction: column;
+}
+
+.flpfooterbottom {
+    position: relative;
+    z-index: 1;
+    min-height: 41px;
+    display: flex;
+    align-items: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.72);
+    color: #ffffff;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+body {
+    padding-bottom: 57px;
+}
+
+.flpfooterstickycta {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 100;
+    min-height: 57px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 24px;
+    padding: 10px 21px;
+    background: #050505;
+    color: #ffffff;
+    box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.22);
+}
+
+.flpfooterstickytext {
+    display: grid;
+    gap: 4px;
+    justify-self: start;
+}
+
+.flpfooterstickytext strong {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.15;
+}
+
+.flpfooterstickytext span {
+    color: #8f97a5;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.flpfooterstickybtn {
+    min-width: 107px;
+    min-height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    border-radius: 999px;
+    background: #17d76d;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.flpfooterstickybtn i {
+    font-size: 15px;
+}
+
+.flpchatwidget {
+    position: fixed;
+    right: 22px;
+    bottom: 17px;
+    z-index: 110;
+    font-family: 'Outfit', sans-serif;
+}
+
+.flpchattoggle {
+    position: relative;
+    width: 54px;
+    height: 54px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 0;
+    background: #ff5a35;
+    color: #ffffff;
+    font-size: 25px;
+    cursor: pointer;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+}
+
+.flpchaticon {
+    position: relative;
+    width: 27px;
+    height: 21px;
+    display: block;
+    border-radius: 14px;
+    background: #ffffff;
+}
+
+.flpchaticon::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    bottom: -5px;
+    border-top: 9px solid #ffffff;
+    border-right: 9px solid transparent;
+    transform: rotate(-8deg);
+}
+
+.flpchaticon::after {
+    content: "";
+    position: absolute;
+    left: 7px;
+    top: 8px;
+    width: 14px;
+    height: 2px;
+    border-radius: 999px;
+    background: #ff5a35;
+    box-shadow: 0 5px 0 #ff5a35;
+}
+
+.flpchattoggle > i {
+    display: none;
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.flpchatwidget.is-open .flpchaticon {
+    display: none;
+}
+
+.flpchatwidget.is-open .flpchattoggle > i {
+    display: inline-block;
+}
+
+.flpchattoggle span {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 18px;
+    height: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #d90f21;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.flpchatpanel {
+    position: absolute;
+    right: 0;
+    bottom: 70px;
+    width: 382px;
+    height: 482px;
+    display: none;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 14px 44px rgba(0, 0, 0, 0.26);
+}
+
+.flpchatwidget:not(.is-open) .flpchatpanel {
+    pointer-events: none;
+}
+
+.flpchatwidget.is-open .flpchatpanel {
+    display: grid;
+    grid-template-rows: 46px 1fr 45px 19px;
+}
+
+.flpchatwidget.is-form-view .flpchatpanel {
+    grid-template-rows: 46px 1fr;
+}
+
+.flpchatheader {
+    position: relative;
+    display: grid;
+    grid-template-columns: 28px 1fr 34px;
+    align-items: center;
+    gap: 4px;
+    padding: 0 10px;
+    background: #ff5039;
+    color: #ffffff;
+}
+
+.flpchatheader strong {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.flpchatwidget.is-form-view .flpchatheader {
+    grid-template-columns: 34px 1fr 34px;
+}
+
+.flpchatwidget.is-form-view .flpchatheader strong,
+.flpchatwidget.is-form-view .flpchatmenubtn,
+.flpchatwidget.is-form-view .flpchatmenu {
+    display: none;
+}
+
+.flpchatback,
+.flpchatmenubtn {
+    width: 28px;
+    height: 28px;
+    border: 0;
+    background: transparent;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.flpchatmenubtn {
+    justify-self: end;
+}
+
+.flpchatwidget.is-form-view .flpchatback {
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.18);
+}
+
+.flpchatmenu {
+    position: absolute;
+    top: 36px;
+    right: 10px;
+    z-index: 3;
+    width: 180px;
+    display: none;
+    padding: 9px 0;
+    border-radius: 2px;
+    background: #ffffff;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.2);
+}
+
+.flpchatmenu::before {
+    content: "";
+    position: absolute;
+    top: -8px;
+    right: 8px;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-bottom: 8px solid #ffffff;
+}
+
+.flpchatwidget.is-menu-open .flpchatmenu {
+    display: grid;
+}
+
+.flpchatmenu button {
+    min-height: 32px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 15px;
+    border: 0;
+    background: transparent;
+    color: #222222;
+    text-align: left;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.flpchatmenu button:hover {
+    background: #f5f5f5;
+}
+
+.flpchatbody {
+    overflow-y: auto;
+    padding: 78px 14px 20px;
+    border-left: 1px solid #eeeeee;
+    border-right: 1px solid #eeeeee;
+}
+
+.flpchatbody p {
+    margin: 0 0 26px 8px;
+    color: #26315c;
+    font-size: 9px;
+}
+
+.flpchatquickreplies {
+    display: none;
+    justify-items: end;
+    gap: 8px;
+}
+
+.flpchatquickreplies a {
+    max-width: 238px;
+    padding: 8px 12px;
+    border: 1px solid #ff5039;
+    border-radius: 6px;
+    color: #ff321f;
+    background: #ffffff;
+    text-align: center;
+    font-size: 10px;
+    line-height: 1.15;
+    text-decoration: none;
+}
+
+.flpchatformview {
+    display: none;
+    overflow-y: auto;
+    padding: 28px 13px;
+    border-left: 1px solid #eeeeee;
+    border-right: 1px solid #eeeeee;
+    background: #ffffff;
+}
+
+.flpchatwidget.is-open[data-flp-active-view="name"] .flpchatformview[data-flp-chat-view="name"],
+.flpchatwidget.is-open[data-flp-active-view="email"] .flpchatformview[data-flp-chat-view="email"] {
+    display: block;
+}
+
+.flpchatwidget.is-form-view .flpchatbody,
+.flpchatwidget.is-form-view .flpchatcomposer,
+.flpchatwidget.is-form-view .flpchatpowered {
+    display: none;
+}
+
+.flpchatformcard {
+    padding: 15px 13px 16px;
+    border-radius: 7px;
+    background: #ffffff;
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.12);
+}
+
+.flpchatformintro {
+    display: grid;
+    grid-template-columns: 34px 1fr;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 22px;
+}
+
+.flpchatformintro span {
+    width: 34px;
+    height: 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 7px;
+    background: #ff5039;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.flpchatformintro p {
+    margin: 0;
+    color: #25324d;
+    font-size: 12px;
+    line-height: 1.28;
+}
+
+.flpchatformview input {
+    width: 100%;
+    height: 30px;
+    margin-bottom: 25px;
+    padding: 0 10px;
+    border: 1px solid #dddddd;
+    border-radius: 7px;
+    outline: 0;
+    color: #111111;
+    background: #ffffff;
+    font: inherit;
+    font-size: 11px;
+}
+
+.flpchatformview input:focus {
+    border-color: #ff5039;
+    box-shadow: 0 0 0 2px rgba(255, 80, 57, 0.12);
+}
+
+.flpchatformactions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.flpchatformactions button {
+    height: 35px;
+    border: 0;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.flpchatcancel {
+    background: #eeeeee;
+    color: #000000;
+}
+
+.flpchatsubmit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    background: #ff5039;
+    color: #ffffff;
+}
+
+.flpchatcomposer {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 24px 24px 24px;
+    align-items: center;
+    gap: 4px;
+    padding: 7px 10px;
+    border: 1px solid #eeeeee;
+    border-top-color: #e5e5e5;
+}
+
+.flpchatcomposer input {
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    color: #111111;
+    font: inherit;
+    font-size: 10px;
+}
+
+.flpchatcomposer button {
+    width: 24px;
+    height: 24px;
+    border: 0;
+    background: transparent;
+    color: #111111;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.flpchatsendbtn {
+    display: none;
+}
+
+.flpchatcomposer.is-typing {
+    grid-template-columns: minmax(0, 1fr) 24px 24px;
+}
+
+.flpchatcomposer.is-typing .flpchatlikebtn,
+.flpchatcomposer.is-typing .flpchatattachbtn {
+    display: none;
+}
+
+.flpchatcomposer.is-typing .flpchatsendbtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #05b86d;
+    font-size: 17px;
+}
+
+.flpchatfileinput {
+    display: none;
+}
+
+.flpchatemoji {
+    position: absolute;
+    right: 10px;
+    bottom: 42px;
+    z-index: 4;
+    display: none;
+    grid-template-columns: repeat(8, 28px);
+    gap: 4px;
+    max-width: min(274px, calc(100vw - 44px));
+    max-height: 180px;
+    overflow-y: auto;
+    padding: 8px;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+
+.flpchatcomposer.is-emoji-open .flpchatemoji {
+    display: grid;
+}
+
+.flpchatemoji button {
+    width: 28px;
+    height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    border-radius: 5px;
+    background: transparent;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.flpchatemoji button:hover {
+    background: #f3f3f3;
+}
+
+.flpchatpowered {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #777777;
+    background: #ffffff;
+    font-size: 9px;
+}
+
+.flpchatwidget.is-open[data-flp-active-view="home"] .flpchatpanel {
+    grid-template-rows: 1fr 38px;
+}
+
+.flpchatwidget.is-open[data-flp-active-view="messages"] .flpchatpanel {
+    grid-template-rows: 46px 1fr 38px;
+}
+
+.flpchatwidget.is-open[data-flp-active-view="chat"] .flpchatpanel {
+    grid-template-rows: 46px 1fr 45px;
+}
+
+.flpchatwidget.is-open.is-form-view .flpchatpanel {
+    grid-template-rows: 46px 1fr;
+}
+
+.flpchathome,
+.flpchatmessages,
+.flpchatbody,
+.flpchatformview,
+.flpchatcomposer,
+.flpchatnav {
+    display: none;
+}
+
+.flpchatwidget.is-open[data-flp-active-view="home"] .flpchathome,
+.flpchatwidget.is-open[data-flp-active-view="messages"] .flpchatmessages,
+.flpchatwidget.is-open[data-flp-active-view="chat"] .flpchatbody {
+    display: block;
+}
+
+.flpchatwidget.is-open[data-flp-active-view="name"] .flpchatformview[data-flp-chat-view="name"],
+.flpchatwidget.is-open[data-flp-active-view="email"] .flpchatformview[data-flp-chat-view="email"] {
+    display: block;
+}
+
+.flpchatwidget.is-open[data-flp-active-view="chat"] .flpchatcomposer {
+    display: grid;
+}
+
+.flpchatwidget.is-open[data-flp-active-view="home"] .flpchatnav,
+.flpchatwidget.is-open[data-flp-active-view="messages"] .flpchatnav {
+    display: grid;
+}
+
+.flpchatwidget[data-flp-active-view="home"] .flpchatheader {
+    display: none;
+}
+
+.flpchatwidget:not([data-flp-active-view="chat"]) .flpchatmenubtn {
+    display: none;
+}
+
+.flpchatwidget[data-flp-active-view="messages"] .flpchatheader,
+.flpchatwidget[data-flp-active-view="chat"] .flpchatheader,
+.flpchatwidget.is-form-view .flpchatheader {
+    grid-template-columns: 34px 1fr 34px;
+}
+
+.flpchatwidget[data-flp-active-view="messages"] .flpchatheader {
+    padding: 0 12px;
+}
+
+.flpchathome {
+    height: 100%;
+    background: #ff5039;
+}
+
+.flpchathomehero {
+    min-height: 284px;
+    padding: 50px 13px 20px;
+    color: #ffffff;
+}
+
+.flpchathomehero h3 {
+    margin: 0 0 12px;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.flpchathomehero h3 span {
+    font-size: 21px;
+}
+
+.flpchathomehero p {
+    max-width: 250px;
+    margin: 0 0 20px;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.45;
+}
+
+.flpchatnewcard,
+.flpchatmessagecard {
+    width: 100%;
+    min-height: 64px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 28px;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px;
+    border-radius: 6px;
+    background: #ffffff;
+    text-align: left;
+    cursor: pointer;
+}
+
+.flpchatnewcard {
+    border: 0;
+}
+
+.flpchatmessagecard {
+    border: 1px solid #ff5039;
+}
+
+.flpchatnewcard strong,
+.flpchatmessagecard strong {
+    display: block;
+    margin-bottom: 3px;
+    color: #111111;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.flpchatnewcard em,
+.flpchatmessagecard em {
+    display: block;
+    color: #657080;
+    font-size: 9px;
+    font-style: normal;
+    line-height: 1.2;
+}
+
+.flpchatnewcard i,
+.flpchatmessagecard i {
+    justify-self: end;
+    color: #ff321f;
+    font-size: 15px;
+}
+
+.flpchatmessages {
+    overflow-y: auto;
+    padding: 15px 14px 18px;
+    border-left: 1px solid #eeeeee;
+    border-right: 1px solid #eeeeee;
+    background: #ffffff;
+}
+
+.flpchatnewlink {
+    margin: 0 0 12px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #111111;
+    font-size: 15px;
+    font-weight: 500;
+    text-align: left;
+    cursor: pointer;
+}
+
+.flpchatmessages h4 {
+    margin: 16px 0 8px;
+    color: #111111;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.flpchatrecent {
+    width: 100%;
+    min-height: 54px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto 14px;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 6px 8px 8px;
+    border: 0;
+    border-bottom: 1px solid #eeeeee;
+    background: #ffffff;
+    text-align: left;
+    cursor: pointer;
+}
+
+.flpchatrecent em,
+.flpchatrecent small {
+    color: #7f8790;
+    font-size: 9px;
+    font-style: normal;
+    line-height: 1.2;
+}
+
+.flpchatrecent strong {
+    display: block;
+    margin-top: 8px;
+    overflow: hidden;
+    color: #111111;
+    font-size: 9px;
+    font-weight: 500;
+    line-height: 1.2;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.flpchatrecent i {
+    color: #777777;
+    font-size: 10px;
+}
+
+.flpchatbody {
+    min-height: 0;
+    overflow-y: hidden;
+    padding: 98px 20px 18px 30px;
+    border-left: 1px solid #eeeeee;
+    border-right: 1px solid #eeeeee;
+    background: #ffffff;
+}
+
+.flpchatbody p {
+    margin: 0 0 29px;
+    color: #26315c;
+    font-size: 11px;
+    line-height: 1.2;
+}
+
+.flpchatquickreplies {
+    display: none;
+    justify-items: end;
+    gap: 10px;
+}
+
+.flpchatwidget.is-open[data-flp-active-view="chat"] .flpchatquickreplies {
+    display: grid;
+}
+
+.flpchatquickreplies a {
+    width: fit-content;
+    max-width: 320px;
+    min-height: 35px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 16px;
+    border: 1px solid #ff5039;
+    border-radius: 7px;
+    color: #ff321f;
+    background: #ffffff;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.15;
+    text-decoration: none;
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(255, 80, 57, 0.08);
+    transition: color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.flpchatquickreplies a:hover {
+    color: #ffffff;
+    background: #ff5039;
+    box-shadow: 0 8px 18px rgba(255, 80, 57, 0.2);
+}
+
+.flpchatmessage {
+    max-width: 78%;
+    margin-top: 12px;
+    padding: 9px 12px;
+    border-radius: 10px;
+    font-size: 13px;
+    line-height: 1.25;
+    word-break: break-word;
+}
+
+.flpchatmessageuser {
+    margin-left: auto;
+    color: #ffffff;
+    background: #ff5039;
+}
+
+.flpchatmessageemoji {
+    margin-left: auto;
+    padding: 0;
+    color: inherit;
+    background: transparent;
+    font-size: 24px;
+    line-height: 1;
+}
+
+.flpchatnav {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    border-top: 1px solid #eeeeee;
+    background: #ffffff;
+}
+
+.flpchatnav button {
+    height: 38px;
+    border: 0;
+    background: transparent;
+    color: #646464;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.flpchatwidget[data-flp-active-view="home"] .flpchatnav button[data-flp-chat-view-open="home"],
+.flpchatwidget[data-flp-active-view="messages"] .flpchatnav button[data-flp-chat-view-open="messages"] {
+    color: #ff5039;
+}
+
+
+/* footer section css end */

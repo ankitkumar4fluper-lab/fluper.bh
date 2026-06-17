@@ -1,0 +1,2533 @@
+﻿/* 1200-1400px Large Desktop */
+
+@media (min-width: 1200px) and (max-width: 1400px) {
+    .imdbbiocontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .imdbbiotopbarright {
+        gap: 0px;
+    }
+    .imdbbiologo {
+        width: 136px;
+        min-height: 60px;
+        display: flex;
+        align-items: center;
+    }
+    .imdbbiologo img {
+        width: 130px;
+        margin-top: 0;
+        display: block;
+    }
+    .imdbbiomenu {
+        gap: 31px;
+    }
+    .imdbbioherocontainer {
+        width: min(1166px, calc(100% - 72px));
+        grid-template-columns: minmax(0, 0.96fr) minmax(400px, 0.86fr);
+        gap: 58px;
+    }
+    .imdbbioclientcontainer {
+        width: min(1166px, calc(100% - 72px));
+        gap: 30px;
+    }
+    .imdbbiogrowthcontainer {
+        width: min(1166px, calc(100% - 72px));
+        gap: 0px;
+    }
+    .imdbbioaboutcontainer {
+        width: min(1166px, calc(100% - 72px));
+        gap: 86px;
+    }
+    .flpleadscontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpservicescontainer,
+    .flphirecontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpchoosecontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpprocesscontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpawardscontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpcomparecontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpravecontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpclientscontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpstartupcontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpfaqcontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flptestimonialcontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpconnectcontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpfootercontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+}
+
+
+/* 992-1199px Desktop */
+
+@media (min-width: 992px) and (max-width: 1199px) {
+    .imdbbiocontainer {
+        width: calc(100% - 44px);
+    }
+    .imdbbiotopbarinner {
+        gap: 18px;
+    }
+    .imdbbiotopbarleft {
+        gap: 14px;
+    }
+    .imdbbiotopbarright {
+        gap: 24px;
+    }
+    .imdbbiotoplink,
+    .imdbbiophone {
+        font-size: 12px;
+    }
+    .imdbbionavbarinner {
+        gap: 24px;
+    }
+    .imdbbiologo {
+        width: 132px;
+        min-height: 58px;
+        display: flex;
+        align-items: center;
+        transform: none;
+    }
+    .imdbbiologo img {
+        width: 126px;
+        margin-top: 0;
+        display: block;
+    }
+    .imdbbiomenu {
+        gap: 18px;
+    }
+    .imdbbionavlist {
+        gap: 18px;
+    }
+    .imdbbionavlist a {
+        font-size: 13px;
+    }
+    .imdbbioquotebtn {
+        min-width: 166px;
+        padding-inline: 18px;
+        font-size: 13px;
+    }
+    .imdbbioherosection,
+    .imdbbioherocontainer {
+        min-height: 560px;
+    }
+    .imdbbioherocontainer {
+        width: calc(100% - 44px);
+        grid-template-columns: minmax(0, 0.92fr) minmax(360px, 0.88fr);
+        gap: 34px;
+    }
+    .imdbbioherocontent h1 {
+        font-size: 28px;
+    }
+    .imdbbioherolead,
+    .imdbbioherotext {
+        font-size: 13px;
+    }
+    .imdbbioawardimage {
+        margin-top: 20px;
+    }
+    .imdbbioawardimage img {
+        width: clamp(320px, 44vw, 520px);
+    }
+    .imdbbioformcard {
+        padding: 22px;
+    }
+    .imdbbioclientcontainer {
+        width: calc(100% - 44px);
+        grid-template-columns: 246px minmax(0, 1fr);
+        gap: 22px;
+    }
+    .imdbbioexperiencebox {
+        padding: 13px 20px;
+    }
+    .imdbbioexperiencebox strong {
+        font-size: 46px;
+    }
+    .imdbbioexperiencebox span {
+        font-size: 14px;
+    }
+    .imdbbiologoitem {
+        flex-basis: 20%;
+        padding: 0 18px;
+        font-size: 24px;
+    }
+    .imdbbiogrowthsection {
+        padding: 50px 0 42px;
+    }
+    .imdbbiogrowthcontainer {
+        width: calc(100% - 44px);
+        grid-template-columns: minmax(0, 0.95fr) minmax(340px, 1fr);
+        gap: 38px;
+    }
+    .imdbbiogrowthcontent h2 {
+        width: 100%;
+        font-size: 34px;
+    }
+    .imdbbiogrowthcontent p {
+        font-size: 14px;
+        line-height: 1.55;
+    }
+    .imdbbiogrowthvisual {
+        min-height: 0;
+    }
+    .imdbbiogrowthvisual img {
+        width: min(100%, 470px);
+    }
+    .imdbbiophoneframe {
+        width: 156px;
+        height: 276px;
+    }
+    .imdbbiophoneframeleft {
+        left: 28px;
+    }
+    .imdbbiophoneframeright {
+        right: 42px;
+    }
+    .imdbbiogrowtharrow {
+        right: 10px;
+    }
+    .imdbbioaboutcontainer {
+        width: calc(100% - 44px);
+        grid-template-columns: minmax(360px, 0.86fr) minmax(0, 1fr);
+        gap: 48px;
+    }
+    .imdbbiocertifiedbox {
+        width: 168px;
+        left: auto;
+        top: auto;
+    }
+    .imdbbiocertifiedbox span {
+        font-size: 25px;
+    }
+    .imdbbioaboutcontent h2 {
+        font-size: 30px;
+    }
+    .imdbbioaboutlead {
+        font-size: 18px;
+    }
+    .imdbbioaboutstats {
+        gap: 24px;
+    }
+    .flpleadscontainer {
+        width: calc(100% - 44px);
+    }
+    .flpleadshead h2 {
+        font-size: 32px;
+    }
+    .flpleadscards {
+        gap: 16px;
+    }
+    .flpleadcard {
+        min-height: 124px;
+    }
+    .flpservicescontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flphirecontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpchoosecontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpchoosebody {
+        gap: 46px;
+    }
+    .flpprocesscontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpprocesscards {
+        gap: 16px;
+    }
+    .flpprocesscard p {
+        font-size: 12px;
+    }
+    .flpawardscontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpawardsbody {
+        gap: 34px;
+    }
+    .flpawardsimage {
+        width: min(100%, 390px);
+    }
+    .flpcomparecontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpravecontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpraveslide {
+        grid-template-columns: minmax(0, 0.95fr) minmax(360px, 0.82fr);
+        gap: 24px;
+    }
+    .flpraveimage {
+        width: min(100%, 410px);
+    }
+    .flpravelogo {
+        font-size: 54px;
+    }
+    .flpravestat strong {
+        font-size: 26px;
+    }
+    .flpclientscontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpclientsgallery {
+        width: min(100%, 960px);
+    }
+    .flpstartupcontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpstartuphead h2 {
+        font-size: 38px;
+    }
+    .flpstartuphead p {
+        font-size: 21px;
+    }
+    .flpstartuplogotrack {
+        gap: 56px;
+    }
+    .flpstartuplogo {
+        width: 220px;
+        min-width: 220px;
+        min-height: 84px;
+    }
+    .flpstartuplogo img {
+        height: 66px;
+    }
+    .flpfaqcontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpfaqcontainer h2 {
+        font-size: 38px;
+    }
+    .flpfaqquestion {
+        padding-inline: 24px;
+        gap: 15px;
+    }
+    .flptestimonialcontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flptestimonialtrack {
+        gap: 32px;
+    }
+    .flptestimonialcard {
+        flex-basis: calc((100% - 64px) / 3);
+    }
+    .flptestimonialcard p {
+        font-size: 12px;
+    }
+    .flpconnectcontainer {
+        width: min(1166px, calc(100% - 72px));
+        grid-template-columns: minmax(0, 1fr) minmax(370px, 0.92fr);
+        gap: 36px;
+    }
+    .flpconnectcard {
+        transform: scale(0.92);
+        transform-origin: center;
+    }
+    .flpfootercontainer {
+        width: min(1166px, calc(100% - 72px));
+    }
+    .flpfootergrid {
+        gap: 34px;
+        grid-template-columns: minmax(260px, 1.15fr) minmax(105px, 0.5fr) minmax(210px, 0.88fr) minmax(190px, 0.75fr);
+    }
+}
+
+
+/* 768-991px Laptop */
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .imdbbiocontainer {
+        width: calc(100% - 38px);
+    }
+    .imdbbiotopbar {
+        min-height: 60px;
+    }
+    .imdbbiotopbarinner {
+        min-height: 60px;
+        gap: 12px;
+    }
+    .imdbbiotopbarleft {
+        max-width: 58%;
+        flex-wrap: wrap;
+        gap: 7px 14px;
+    }
+    .imdbbiotopbarright {
+        gap: 18px;
+    }
+    .imdbbiotoplink,
+    .imdbbiophone {
+        font-size: 12px;
+    }
+    .imdbbionavbar,
+    .imdbbionavbarinner {
+        min-height: 86px;
+    }
+    .imdbbiologo {
+        width: 126px;
+        min-height: 54px;
+        display: flex;
+        align-items: center;
+        transform: none;
+    }
+    .imdbbiologo img {
+        width: 120px;
+        margin-top: 0;
+        display: block;
+    }
+    .imdbbiomenutoggle {
+        display: inline-flex;
+    }
+    .imdbbiomenu {
+        position: absolute;
+        left: 19px;
+        right: 19px;
+        top: calc(100% - 1px);
+        display: grid;
+        gap: 16px;
+        padding: 18px;
+        border: 1px solid #eeeeee;
+        border-top: 3px solid #f11934;
+        border-radius: 0 0 8px 8px;
+        background: #ffffff;
+        box-shadow: 0 18px 34px rgba(0, 0, 0, 0.12);
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(-8px);
+        transition: opacity 180ms ease, transform 180ms ease;
+    }
+    .imdbbiomenu.is-open {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+    }
+    .imdbbionavlist {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px 16px;
+    }
+    .imdbbionavlist a {
+        min-height: 36px;
+        font-size: 14px;
+    }
+    .imdbbioquotebtn {
+        width: max-content;
+        min-width: 186px;
+    }
+    .imdbbioherosection,
+    .imdbbioherocontainer {
+        min-height: auto;
+    }
+    .imdbbioherosection {
+        background-position: center;
+    }
+    .imdbbioherooverlay {
+        background: linear-gradient(180deg, rgba(0, 0, 0, 0.86) 0%, rgba(0, 0, 0, 0.68) 100%);
+    }
+    .imdbbioherocontainer {
+        width: calc(100% - 38px);
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 42px 0;
+    }
+    .imdbbioherocontent {
+        max-width: 680px;
+    }
+    .imdbbioherocontent h1,
+    .imdbbioherolead,
+    .imdbbioherotext {
+        max-width: 620px;
+    }
+    .imdbbioformcard {
+        max-width: 100%;
+        justify-self: stretch;
+    }
+    .imdbbioclientsection {
+        padding: 30px 0;
+    }
+    .imdbbioclientcontainer {
+        width: calc(100% - 38px);
+        grid-template-columns: 220px minmax(0, 1fr);
+        gap: 20px;
+    }
+    .imdbbioexperiencebox {
+        min-height: 70px;
+        padding: 12px 18px;
+    }
+    .imdbbioexperiencebox strong {
+        font-size: 40px;
+    }
+    .imdbbioexperiencebox span {
+        font-size: 13px;
+    }
+    .imdbbiologoitem {
+        flex-basis: 33.3333%;
+        padding: 0 16px;
+        font-size: 23px;
+    }
+    .imdbbiogrowthsection {
+        padding: 56px 0 48px;
+    }
+    .imdbbiogrowthcontainer {
+        width: calc(100% - 38px);
+        grid-template-columns: 1fr;
+        gap: 34px;
+    }
+    .imdbbiogrowthcontent h2,
+    .imdbbiogrowthcontent p {
+        max-width: 100%;
+    }
+    .imdbbiogrowthvisual {
+        width: min(520px, 100%);
+        min-height: 0;
+        justify-self: center;
+    }
+    .imdbbiogrowthvisual img {
+        margin: 0 auto;
+    }
+    .imdbbiophoneframeleft {
+        left: 70px;
+    }
+    .imdbbiophoneframeright {
+        right: 78px;
+    }
+    .imdbbioaboutsection {
+        padding: 44px 0;
+    }
+    .imdbbioaboutcontainer {
+        width: calc(100% - 38px);
+        grid-template-columns: 1fr;
+        gap: 34px;
+    }
+    .imdbbioaboutmedia {
+        width: min(430px, 100%);
+        justify-self: center;
+    }
+    .imdbbioaboutcontent {
+        text-align: left;
+    }
+    .imdbbioaboutcontent h2,
+    .imdbbioaboutlead {
+        max-width: 100%;
+    }
+    .flpleadssection {
+        padding: 36px 0 54px;
+    }
+    .flpleadscontainer {
+        width: calc(100% - 38px);
+    }
+    .flpleadshead h2 {
+        font-size: 30px;
+    }
+    .flpleadshead p {
+        margin-top: 24px;
+    }
+    .flpleadscards {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+        margin-top: 34px;
+    }
+    .flpservicessection {
+        padding: 34px 0 44px;
+    }
+    .flpservicescontainer {
+        width: calc(100% - 38px);
+    }
+    .flpservicestabshell {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    .flpservicestab {
+        width: 100%;
+        min-height: 96px;
+        gap: 16px;
+        padding: 18px 20px;
+        border-radius: 18px;
+    }
+    .flpservicestabicon {
+        flex-basis: 104px;
+        width: 104px;
+        min-height: 64px;
+    }
+    span.flpservicestabicon img {
+        width: 78px;
+        max-height: 72px;
+    }
+    .flpservicestab strong {
+        font-size: 22px;
+        line-height: 1.12;
+    }
+    .flpservicestab small {
+        font-size: 14px;
+        line-height: 1.2;
+    }
+    .flpservicespanel {
+        display: none;
+    }
+    .flpserviceaccordionpanel.is-open {
+        display: grid;
+        gap: 18px;
+        padding: 28px;
+        border-radius: 0 0 11px 11px;
+        background: #eaf2ff;
+    }
+    .flpserviceaccordionpanel h3 {
+        margin: 0 0 -4px;
+        color: #000000;
+        font-size: 22px;
+        font-weight: 800;
+        line-height: 1.15;
+    }
+    .flpserviceaccordionpanel p {
+        margin: 0;
+        color: #20202a;
+        font-size: 13px;
+        line-height: 1.55;
+    }
+    .flphiresection {
+        padding: 42px 0 38px;
+    }
+    .flphiresection::before {
+        width: 72px;
+    }
+    .flphirecontainer {
+        width: calc(100% - 38px);
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .flphirevisual {
+        min-height: 286px;
+        width: min(430px, 100%);
+    }
+    .flphirecontent {
+        max-width: 100%;
+    }
+    .flpchoosesection {
+        padding: 34px 0;
+    }
+    .flpchoosecontainer {
+        width: calc(100% - 38px);
+    }
+    .flpchoosebody {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+    .flpchoosepoints {
+        max-width: 650px;
+        margin: 0 auto;
+    }
+    .flpchoosepoint {
+        grid-template-columns: 73px minmax(0, 1fr);
+        gap: 18px;
+    }
+    .flpchooseicon {
+        width: 73px;
+        height: 73px;
+        font-size: 37px;
+    }
+    .flpchooseicon i {
+        font-size: 37px;
+    }
+    .flpchoosepoint p {
+        max-width: 100%;
+    }
+    .flpprocesssection {
+        padding: 38px 0 52px;
+    }
+    .flpprocesscontainer {
+        width: calc(100% - 38px);
+    }
+    .flpprocesshead h2 {
+        font-size: 34px;
+    }
+    .flpprocesscards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 34px 18px;
+    }
+    .flpawardssection {
+        padding: 34px 0;
+    }
+    .flpawardscontainer {
+        width: calc(100% - 38px);
+    }
+    .flpawardsbody {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .flpawardsvisual {
+        min-height: 300px;
+    }
+    .flpawardsimage {
+        height: 300px;
+    }
+    .flpawardscontent {
+        max-width: 620px;
+        margin: 0 auto;
+    }
+    .flpcomparesection {
+        padding: 30px 0 34px;
+    }
+    .flpcomparecontainer {
+        width: calc(100% - 38px);
+    }
+    .flpravecontainer {
+        width: calc(100% - 38px);
+    }
+    .flpravehead {
+        padding: 32px 20px 42px;
+    }
+    .flpravehead p {
+        font-size: 20px;
+    }
+    .flpraveslide {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        gap: 26px;
+        padding: 12px 0 36px;
+    }
+    .flpravecontent {
+        padding-left: 0;
+    }
+    .flpravetext {
+        max-width: 100%;
+    }
+    .flpraveawards,
+    .flpravestats {
+        width: min(100%, 520px);
+    }
+    .flpravevisual {
+        min-height: 286px;
+        justify-content: center;
+    }
+    .flpraveimage {
+        width: min(100%, 405px);
+    }
+    .flpravedots {
+        right: 50%;
+        transform: translateX(50%);
+    }
+    .flpravearrow {
+        width: 42px;
+        height: 42px;
+    }
+    .flpravearrowprev {
+        left: 8px;
+    }
+    .flpravearrownext {
+        right: 8px;
+    }
+    .flpclientscontainer {
+        width: calc(100% - 38px);
+    }
+    .flpclientsgallery {
+        width: min(100%, 900px);
+    }
+    .flpstartupcontainer {
+        width: calc(100% - 38px);
+    }
+    .flpstartupsection {
+        min-height: 410px;
+        padding: 48px 0 46px;
+    }
+    .flpstartupsection::before {
+        background-position: center bottom;
+        background-size: cover;
+    }
+    .flpstartuphead {
+        margin-bottom: 36px;
+    }
+    .flpstartuphead h2 {
+        font-size: 34px;
+    }
+    .flpstartuphead p {
+        font-size: 19px;
+    }
+    .flpstartupmarqueewrap {
+        gap: 34px;
+    }
+    .flpstartuplogotrack {
+        gap: 48px;
+    }
+    .flpstartuplogo {
+        width: 205px;
+        min-width: 205px;
+        min-height: 78px;
+        font-size: 25px;
+    }
+    .flpstartuplogo img {
+        height: 62px;
+    }
+    .flpstartuplogoadcb {
+        font-size: 39px;
+    }
+    .flpstartuplogodut {
+        font-size: 44px;
+    }
+    .flpfaqcontainer {
+        width: calc(100% - 38px);
+    }
+    .flpfaqcontainer h2 {
+        margin-bottom: 44px;
+        font-size: 34px;
+    }
+    .flpfaqgrid {
+        gap: 16px;
+    }
+    .flpfaqquestion {
+        min-height: 78px;
+        grid-template-columns: 30px minmax(0, 1fr) 18px;
+        gap: 12px;
+        padding: 16px 18px;
+    }
+    .flpfaqanswer p {
+        padding-inline: 60px 28px;
+    }
+    .flptestimonialcontainer {
+        width: calc(100% - 38px);
+    }
+    .flptestimonialcontainer h2 {
+        margin-bottom: 52px;
+        font-size: 32px;
+    }
+    .flptestimonialtrack {
+        gap: 28px;
+    }
+    .flptestimonialcard {
+        flex-basis: calc((100% - 28px) / 2);
+    }
+    .flptestimonialcard p {
+        font-size: 12px;
+    }
+    .flpconnectcontainer {
+        width: calc(100% - 38px);
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+    .flpconnectvisual {
+        min-height: 385px;
+    }
+    .flpconnectform {
+        width: min(100%, 560px);
+        margin: 0 auto;
+    }
+    .flpfootercontainer {
+        width: calc(100% - 38px);
+    }
+    .flpfootergrid {
+        grid-template-columns: 1.2fr 0.8fr 1fr;
+        gap: 28px;
+    }
+    .flpfootersocial {
+        grid-column: 2 / 4;
+    }
+}
+
+
+/* 601-767px Large Mobile */
+
+@media (min-width: 601px) and (max-width: 767px) {
+    .imdbbiocontainer {
+        width: calc(100% - 32px);
+    }
+    .imdbbiotopbar {
+        min-height: 88px;
+    }
+    .imdbbiotopbarinner {
+        min-height: 88px;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 10px;
+    }
+    .imdbbiotopbarleft,
+    .imdbbiotopbarright {
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+    }
+    .imdbbiotoplink,
+    .imdbbiophone {
+        font-size: 12px;
+    }
+    .imdbbionavbar,
+    .imdbbionavbarinner {
+        min-height: 82px;
+    }
+    .imdbbiologo {
+        width: 122px;
+        min-height: 52px;
+        display: flex;
+        align-items: center;
+        transform: none;
+    }
+    .imdbbiologo img {
+        width: 116px;
+        margin-top: 0;
+        display: block;
+    }
+    .imdbbiomenutoggle {
+        display: inline-flex;
+    }
+    .imdbbiomenu {
+        position: absolute;
+        left: 16px;
+        right: 16px;
+        top: calc(100% - 1px);
+        display: grid;
+        gap: 16px;
+        padding: 18px;
+        border: 1px solid #eeeeee;
+        border-top: 3px solid #f11934;
+        border-radius: 0 0 8px 8px;
+        background: #ffffff;
+        box-shadow: 0 18px 34px rgba(0, 0, 0, 0.12);
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(-8px);
+        transition: opacity 180ms ease, transform 180ms ease;
+    }
+    .imdbbiomenu.is-open {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+    }
+    .imdbbionavlist {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px 14px;
+    }
+    .imdbbionavlist a {
+        min-height: 36px;
+        font-size: 14px;
+    }
+    .imdbbioquotebtn {
+        width: 100%;
+        min-width: 0;
+    }
+    .imdbbioherosection,
+    .imdbbioherocontainer {
+        min-height: auto;
+    }
+    .imdbbioherooverlay {
+        background: linear-gradient(180deg, rgba(0, 0, 0, 0.88) 0%, rgba(0, 0, 0, 0.7) 100%);
+    }
+    .imdbbioherocontainer {
+        width: calc(100% - 32px);
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding: 38px 0;
+    }
+    .imdbbioherocontent h1 {
+        font-size: 27px;
+    }
+    .imdbbioherolead,
+    .imdbbioherotext {
+        font-size: 13px;
+    }
+    .imdbbioawardimage {
+        margin-top: 20px;
+    }
+    .imdbbioawardimage img {
+        width: min(100%, 520px);
+    }
+    .imdbbioawardbadge {
+        min-height: 84px;
+        padding: 10px 8px;
+    }
+    .imdbbioformcard {
+        max-width: 100%;
+        justify-self: stretch;
+        padding: 22px;
+        border-radius: 16px;
+    }
+    .imdbbioformgrid {
+        gap: 12px;
+    }
+    .imdbbioclientsection {
+        padding: 28px 0;
+    }
+    .imdbbioclientcontainer {
+        width: calc(100% - 32px);
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .imdbbioexperiencebox {
+        width: min(277px, 100%);
+        justify-self: center;
+    }
+    .imdbbiologoitem {
+        flex-basis: 50%;
+        min-height: 50px;
+        padding: 0 18px;
+        font-size: 23px;
+    }
+    .imdbbiogrowthsection {
+        padding: 50px 0 44px;
+    }
+    .imdbbiogrowthcontainer {
+        width: calc(100% - 32px);
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .imdbbiogrowthcontent h2 {
+        max-width: 100%;
+        font-size: 26px;
+    }
+    .imdbbiogrowthcontent p {
+        max-width: 100%;
+    }
+    .imdbbiogrowthvisual {
+        width: min(470px, 100%);
+        min-height: 0;
+        justify-self: center;
+    }
+    .imdbbiogrowthvisual img {
+        margin: 0 auto;
+    }
+    .imdbbiophoneframe {
+        width: 150px;
+        height: 266px;
+    }
+    .imdbbiophoneframeleft {
+        left: 54px;
+    }
+    .imdbbiophoneframeright {
+        right: 52px;
+    }
+    .imdbbiogrowtharrow {
+        top: 2px;
+        right: 12px;
+        width: 30px;
+        height: 30px;
+    }
+    .imdbbioaboutsection {
+        padding: 42px 0;
+    }
+    .imdbbioaboutcontainer {
+        width: calc(100% - 32px);
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .imdbbioaboutmedia {
+        width: min(420px, 100%);
+        min-height: 405px;
+        justify-self: center;
+        gap: 14px;
+    }
+    .imdbbiocertifiedbox {
+        width: 172px;
+        min-height: 136px;
+        top: auto;
+        left: auto;
+        padding: 18px 16px;
+    }
+    .imdbbiocertifiedbox span {
+        font-size: 25px;
+    }
+    .imdbbioaboutcontent h2 {
+        font-size: 30px;
+    }
+    .imdbbioaboutlead {
+        font-size: 18px;
+    }
+    .imdbbioaboutstats {
+        gap: 22px;
+    }
+    .flpleadssection {
+        padding: 34px 0 48px;
+    }
+    .flpleadscontainer {
+        width: calc(100% - 32px);
+    }
+    .flpleadshead h2 {
+        font-size: 28px;
+    }
+    .flpleadshead p {
+        margin-top: 20px;
+        font-size: 14px;
+    }
+    .flpleadscards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+        margin-top: 30px;
+    }
+    .flpservicessection {
+        padding: 32px 0 42px;
+    }
+    .flpservicescontainer {
+        width: calc(100% - 32px);
+    }
+    .flpserviceshead {
+        align-items: flex-start;
+        margin-bottom: 26px;
+    }
+    .flpserviceshead h2 {
+        font-size: 27px;
+    }
+    .flpservicestabshell {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    .flpservicestab {
+        width: 100%;
+        min-height: 102px;
+        gap: 16px;
+        padding: 20px 18px;
+        border-radius: 20px;
+    }
+    .flpservicestabicon {
+        flex-basis: 106px;
+        width: 106px;
+        min-height: 66px;
+    }
+    span.flpservicestabicon img {
+        width: 80px;
+        max-height: 76px;
+    }
+    .flpservicestab strong {
+        font-size: 22px;
+        line-height: 1.12;
+    }
+    .flpservicestab small {
+        font-size: 14px;
+        line-height: 1.2;
+    }
+    .flpservicespanel {
+        display: none;
+    }
+    .flpserviceaccordionpanel.is-open {
+        display: grid;
+        gap: 18px;
+        padding: 26px;
+        border-radius: 0 0 11px 11px;
+        background: #eaf2ff;
+    }
+    .flpserviceaccordionpanel h3 {
+        margin: 0;
+        color: #000000;
+        font-size: 22px;
+        font-weight: 800;
+    }
+    .flpserviceaccordionpanel p {
+        margin: 0;
+        color: #20202a;
+        font-size: 13px;
+        line-height: 1.55;
+    }
+    .flpserviceaccordionpanel .flpserviceslogos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+    .flphiresection {
+        padding: 40px 0 36px;
+    }
+    .flphiresection::before {
+        width: 60px;
+    }
+    .flphirecontainer {
+        width: calc(100% - 32px);
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+    .flphirevisual {
+        min-height: 270px;
+        width: min(410px, 100%);
+    }
+    .flphireimage {
+        height: 270px;
+    }
+    .flphirecontent h2 {
+        font-size: 24px;
+    }
+    .flphirecontent h2 small {
+        font-size: 23px;
+    }
+    .flpchoosesection {
+        padding: 32px 0;
+    }
+    .flpchoosecontainer {
+        width: calc(100% - 32px);
+    }
+    .flpchoosehead h2 {
+        font-size: 24px;
+    }
+    .flpchoosebody {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .flpchoosepoints {
+        max-width: 620px;
+        margin: 0 auto;
+    }
+    .flpchoosepoint {
+        grid-template-columns: 68px minmax(0, 1fr);
+        gap: 16px;
+    }
+    .flpchooseicon {
+        width: 68px;
+        height: 68px;
+        font-size: 34px;
+    }
+    .flpchooseicon i {
+        font-size: 34px;
+    }
+    .flpchooseimage {
+        width: min(304px, 100%);
+    }
+    .flpprocesssection {
+        padding: 36px 0 50px;
+    }
+    .flpprocesscontainer {
+        width: calc(100% - 32px);
+    }
+    .flpprocesshead h2 {
+        font-size: 31px;
+    }
+    .flpprocesshead p {
+        font-size: 15px;
+    }
+    .flpprocesscards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 34px 16px;
+    }
+    .flpawardssection {
+        padding: 32px 0;
+    }
+    .flpawardscontainer {
+        width: calc(100% - 32px);
+    }
+    .flpawardshead h2 {
+        font-size: 27px;
+    }
+    .flpawardsbody {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+    .flpawardsvisual {
+        min-height: 280px;
+    }
+    .flpawardsimage {
+        height: 280px;
+    }
+    .flpawardsgrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .flpawardsitem:nth-child(3n + 2) {
+        border-left: 0;
+        border-right: 0;
+    }
+    .flpawardsitem:nth-child(even) {
+        border-left: 1px solid #cccccc;
+    }
+    .flpcomparesection {
+        padding: 28px 0 32px;
+    }
+    .flpcomparecontainer {
+        width: calc(100% - 32px);
+    }
+    .flpcomparecontainer h2 {
+        font-size: 27px;
+    }
+    .flpcomparetablewrap {
+        overflow-x: auto;
+    }
+    .flpcomparetable {
+        min-width: 650px;
+    }
+    .flpravecontainer {
+        width: calc(100% - 32px);
+    }
+    .flpravesection {
+        padding: 24px 0 30px;
+    }
+    .flpravehead {
+        padding: 30px 18px 38px;
+    }
+    .flpravehead h2 {
+        font-size: 17px;
+    }
+    .flpravehead p {
+        font-size: 18px;
+    }
+    .flpraveslide {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        gap: 22px;
+        padding: 6px 0 36px;
+    }
+    .flpravecontent {
+        padding-left: 0;
+    }
+    .flpravelogo {
+        font-size: 50px;
+    }
+    .flpravebadge {
+        font-size: 12px;
+    }
+    .flpravetext {
+        max-width: 100%;
+        font-size: 11px;
+    }
+    .flpraveawards {
+        width: calc(100% - 24px);
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        padding-inline: 18px;
+    }
+    .flpravestats {
+        width: 100%;
+    }
+    .flpravestat strong {
+        font-size: 25px;
+    }
+    .flpravevisual {
+        min-height: 260px;
+        justify-content: center;
+    }
+    .flpraveimage {
+        width: min(100%, 370px);
+    }
+    .flpravedots {
+        right: 50%;
+        transform: translateX(50%);
+    }
+    .flpravearrow {
+        top: auto;
+        bottom: 4px;
+        width: 38px;
+        height: 38px;
+        transform: none;
+    }
+    .flpravearrow:hover,
+    .flpravearrow:focus-visible {
+        transform: scale(1.05);
+    }
+    .flpravearrowprev {
+        left: 18px;
+    }
+    .flpravearrownext {
+        right: 18px;
+    }
+    .flpclientscontainer {
+        width: calc(100% - 32px);
+    }
+    .flpclientshead h2 {
+        font-size: 28px;
+    }
+    .flpclientshead p {
+        font-size: 12px;
+    }
+    .flpclientsgallery {
+        width: 100%;
+    }
+    .flpstartupcontainer {
+        width: calc(100% - 32px);
+    }
+    .flpstartupsection {
+        min-height: 380px;
+        padding: 44px 0 42px;
+    }
+    .flpstartupsection::before {
+        background-position: center bottom;
+        background-size: cover;
+    }
+    .flpstartuphead {
+        margin-bottom: 30px;
+    }
+    .flpstartuphead h2 {
+        font-size: 31px;
+    }
+    .flpstartuphead p {
+        font-size: 17px;
+    }
+    .flpstartupmarqueewrap {
+        gap: 30px;
+    }
+    .flpstartuplogotrack {
+        gap: 42px;
+        animation-duration: 42s;
+    }
+    .flpstartupmarqueetwo .flpstartuplogotrack {
+        animation-duration: 46s;
+    }
+    .flpstartuplogo {
+        width: 185px;
+        min-width: 185px;
+        min-height: 72px;
+        font-size: 22px;
+    }
+    .flpstartuplogo img {
+        height: 56px;
+    }
+    .flpstartuplogoadcb {
+        font-size: 34px;
+    }
+    .flpstartuplogodut {
+        font-size: 38px;
+    }
+    .flpfaqcontainer {
+        width: calc(100% - 32px);
+    }
+    .flpfaqsection {
+        padding: 30px 0;
+    }
+    .flpfaqcontainer h2 {
+        margin-bottom: 34px;
+        font-size: 30px;
+    }
+    .flpfaqgrid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    .flpfaqquestion {
+        min-height: 72px;
+        padding: 15px 20px;
+    }
+    .flpfaqanswer p {
+        padding-inline: 72px 28px;
+    }
+    .flptestimonialcontainer {
+        width: calc(100% - 32px);
+    }
+    .flptestimonialsection {
+        padding: 6px 0 26px;
+    }
+    .flptestimonialcontainer h2 {
+        margin-bottom: 46px;
+        font-size: 29px;
+    }
+    .flptestimonialcontainer h2::after {
+        width: 300px;
+        height: 8px;
+    }
+    .flptestimonialtrack {
+        gap: 22px;
+    }
+    .flptestimonialcard {
+        flex-basis: calc((100% - 22px) / 2);
+        padding: 24px 18px 76px;
+    }
+    .flptestimoniallogo {
+        font-size: 24px;
+    }
+    .flptestimoniallogocareem {
+        font-size: 34px;
+    }
+    .flptestimonialcard p {
+        font-size: 12px;
+    }
+    .flpconnectcontainer {
+        width: calc(100% - 32px);
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+    .flpconnectvisual {
+        min-height: 372px;
+    }
+    .flpconnectcard {
+        min-width: 158px;
+        padding-left: 62px;
+    }
+    .flpconnectcard::before {
+        width: 40px;
+        height: 40px;
+    }
+    .flpconnectcard span {
+        left: 62px;
+    }
+    .flpconnectcard strong {
+        font-size: 19px;
+    }
+    .flpconnectcard em {
+        font-size: 10px;
+    }
+    .flpconnectform {
+        padding: 24px 24px;
+    }
+    .flpfootercontainer {
+        width: calc(100% - 32px);
+    }
+    .flpfootertopinner {
+        min-height: 126px;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 18px;
+    }
+    .flpfootergrid {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+    }
+    .flpfooterbrand {
+        grid-column: 1 / -1;
+    }
+    .flpfooterlogo {
+        width: 190px;
+    }
+    .flpfooterlogo img {
+        width: 190px;
+    }
+    .flpfootersocial {
+        grid-column: 1 / -1;
+    }
+}
+
+
+/* 320-600px Mobile */
+
+@media (min-width: 320px) and (max-width: 600px) {
+    body {
+        padding-bottom: 82px;
+    }
+    .imdbbiocontainer {
+        width: calc(100% - 24px);
+    }
+    .imdbbiotopbar {
+        display: none;
+    }
+    .imdbbiotopbarinner {
+        min-height: 132px;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: center;
+        gap: 10px;
+    }
+    .imdbbiotopbarleft,
+    .imdbbiotopbarright {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 9px;
+    }
+    .imdbbiotoplink,
+    .imdbbiophone {
+        max-width: 100%;
+        font-size: 12px;
+        line-height: 1.3;
+        white-space: normal;
+    }
+    .imdbbioflag {
+        width: 27px;
+        height: 20px;
+    }
+    .imdbbionavbar,
+    .imdbbionavbarinner {
+        min-height: 78px;
+    }
+    .imdbbionavbarinner {
+        gap: 14px;
+    }
+    .imdbbiologo {
+        width: 118px;
+        min-height: 48px;
+        display: flex;
+        align-items: center;
+        transform: none;
+        margin-right: 0;
+    }
+    .imdbbiologo img {
+        width: 112px;
+        margin-top: 0;
+        display: block;
+    }
+    .imdbbiomenutoggle {
+        display: inline-flex;
+        width: 42px;
+        height: 38px;
+    }
+    .imdbbiomenu {
+        position: absolute;
+        left: 12px;
+        right: 12px;
+        top: calc(100% - 1px);
+        display: grid;
+        gap: 14px;
+        padding: 16px;
+        border: 1px solid #eeeeee;
+        border-top: 3px solid #f11934;
+        border-radius: 0 0 8px 8px;
+        background: #ffffff;
+        box-shadow: 0 18px 34px rgba(0, 0, 0, 0.12);
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(-8px);
+        transition: opacity 180ms ease, transform 180ms ease;
+    }
+    .imdbbiomenu.is-open {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+    }
+    .imdbbionavlist {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+    .imdbbionavlist a {
+        min-height: 35px;
+        font-size: 14px;
+    }
+    .imdbbioquotebtn {
+        width: 100%;
+        min-width: 0;
+        min-height: 40px;
+        padding-inline: 16px;
+        font-size: 14px;
+    }
+    .imdbbioherosection,
+    .imdbbioherocontainer {
+        min-height: auto;
+    }
+    .imdbbioherosection {
+        background-position: center top;
+    }
+    .imdbbioherooverlay {
+        background: linear-gradient(180deg, rgba(0, 0, 0, 0.91) 0%, rgba(0, 0, 0, 0.76) 100%);
+    }
+    .imdbbioherocontainer {
+        width: calc(100% - 24px);
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 32px 0;
+    }
+    .imdbbioherocontent {
+        text-align: center;
+    }
+    .imdbbioheroeyebrow {
+        font-size: 11px;
+    }
+    .imdbbioherocontent h1 {
+        font-size: 24px;
+        line-height: 1.22;
+    }
+    .imdbbioherolead,
+    .imdbbioherotext {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 12px;
+        line-height: 1.65;
+    }
+    .imdbbioheroactions {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        margin: 18px 0 22px;
+    }
+    .imdbbioheroaction {
+        width: 50%;
+    }
+    .imdbbioawardimage {
+        margin-top: 18px;
+    }
+    .imdbbioawardimage img {
+        width: min(100%, 360px);
+    }
+    .imdbbioformcard {
+        max-width: 100%;
+        justify-self: stretch;
+        padding: 18px 14px;
+        border-radius: 14px;
+    }
+    .imdbbioformhead h2 {
+        font-size: 19px;
+    }
+    .imdbbioformgrid {
+        grid-template-columns: 1fr;
+        gap: 11px;
+    }
+    .imdbbiofieldfull {
+        grid-column: auto;
+    }
+    .imdbbiofield textarea {
+        min-height: 86px;
+    }
+    .imdbbioclientsection {
+        padding: 24px 0;
+    }
+    .imdbbioclientcontainer {
+        width: calc(100% - 24px);
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    .imdbbioexperiencebox {
+        width: 100%;
+        min-height: 70px;
+        padding: 12px 18px;
+    }
+    .imdbbioexperiencebox strong {
+        font-size: 40px;
+    }
+    .imdbbioexperiencebox span {
+        font-size: 14px;
+    }
+    .imdbbiologoitem {
+        flex-basis: 100%;
+        min-height: 48px;
+        padding: 0 18px;
+        border-right: 0;
+        font-size: 25px;
+    }
+    .imdbbiogrowthsection {
+        padding: 38px 0 34px;
+    }
+    .imdbbiogrowthcontainer {
+        width: calc(100% - 24px);
+        grid-template-columns: 1fr;
+        gap: 26px;
+    }
+    .imdbbiogrowthcontent {
+        text-align: center;
+    }
+    .imdbbiogrowthcontent h2 {
+        max-width: 100%;
+        font-size: 30px;
+        line-height: 1.14;
+    }
+    .imdbbiogrowthcontent p {
+        max-width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 14px;
+        line-height: 1.55;
+    }
+    .imdbbiogrowthbtn {
+        width: auto;
+        min-height: 42px;
+    }
+    .imdbbiogrowthvisual {
+        width: 100%;
+        overflow: hidden;
+    }
+    .imdbbiogrowthvisual img {
+        width: min(100%, 430px);
+        margin: 0 auto;
+    }
+    .imdbbiophoneframe {
+        width: 132px;
+        height: 238px;
+        border-width: 6px;
+        border-radius: 26px;
+    }
+    .imdbbiophoneframeleft {
+        left: calc(50% - 132px);
+        top: 18px;
+    }
+    .imdbbiophoneframeright {
+        right: calc(50% - 132px);
+        top: 38px;
+    }
+    .imdbbiogrowtharrow {
+        top: 0;
+        right: 8px;
+        width: 26px;
+        height: 26px;
+        border-top-width: 7px;
+        border-right-width: 7px;
+    }
+    .imdbbiogrowtharrow::before {
+        width: 34px;
+        height: 7px;
+    }
+    .imdbbiophonescreentaxi {
+        padding: 28px 12px 12px;
+    }
+    .imdbbiophonescreentaxi strong {
+        font-size: 13px;
+    }
+    .imdbbiophonescreentaxi small {
+        font-size: 12px;
+    }
+    .imdbbiofoodbrand strong {
+        font-size: 26px;
+    }
+    .imdbbioaboutsection {
+        padding: 38px 0;
+    }
+    .imdbbioaboutcontainer {
+        width: calc(100% - 24px);
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+    .imdbbioaboutmedia {
+        min-height: 330px;
+        justify-content: center;
+        gap: 10px;
+    }
+    .imdbbiocertifiedbox {
+        left: auto;
+        top: auto;
+        width: 132px;
+        min-height: 112px;
+        padding: 14px 12px;
+    }
+    .imdbbiocertifiedbox strong {
+        font-size: 24px;
+    }
+    .imdbbiocertifiedbox span {
+        font-size: 21px;
+    }
+    .imdbbioaboutphone {
+        width: 144px;
+        height: 315px;
+        margin-left: 0;
+        border-radius: 27px;
+    }
+    .imdbbioaboutcontent {
+        text-align: center;
+    }
+    .imdbbioaboutcontent h2 {
+        font-size: 26px;
+        line-height: 1.25;
+    }
+    .imdbbioabouteyebrow {
+        font-size: 19px;
+    }
+    .imdbbioaboutlead {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 16px;
+    }
+    .imdbbioaboutstats {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 16px;
+    }
+    .imdbbioaboutstat {
+        width: min(100%, 260px);
+        text-align: left;
+    }
+    .imdbbioaboutbtn {
+        width: 50%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .flpleadssection {
+        padding: 32px 0 42px;
+    }
+    .flpleadscontainer {
+        width: calc(100% - 24px);
+    }
+    .flpleadshead h2 {
+        font-size: 25px;
+    }
+    .flpleadshead p {
+        margin-top: 18px;
+        font-size: 13px;
+    }
+    .flpleadscards {
+        grid-template-columns: 1fr;
+        gap: 13px;
+        margin-top: 26px;
+    }
+    .flpleadcard {
+        min-height: 112px;
+    }
+    .flpservicessection {
+        padding: 30px 0 38px;
+    }
+    .flpservicescontainer {
+        width: calc(100% - 24px);
+    }
+    .flpserviceshead {
+        display: grid;
+        gap: 16px;
+        margin-bottom: 22px;
+    }
+    .flpserviceshead h2 {
+        font-size: 25px;
+    }
+    .flpservicescontacttop {
+        width: max-content;
+    }
+    .flpservicestabshell {
+        min-height: auto;
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+    .flpservicestablist {
+        gap: 9px;
+    }
+    .flpservicestab {
+        width: 100%;
+        min-height: 96px;
+        gap: 14px;
+        padding: 18px 14px;
+        border-radius: 18px;
+    }
+    .flpservicestabicon {
+        flex-basis: 104px;
+        width: 104px;
+        min-height: 64px;
+    }
+    span.flpservicestabicon img {
+        width: 80px;
+        max-height: 76px;
+    }
+    .flpservicestab strong {
+        font-size: 22px;
+        line-height: 1.12;
+    }
+    .flpservicestab small {
+        font-size: 14px;
+        line-height: 1.2;
+    }
+    .flpservicespanel {
+        display: none;
+    }
+    .flpserviceaccordionpanel.is-open {
+        display: grid;
+        gap: 16px;
+        padding: 22px 16px;
+        border-radius: 0 0 11px 11px;
+        background: #eaf2ff;
+    }
+    .flpserviceaccordionpanel h3 {
+        margin: 0;
+        color: #000000;
+        font-size: 21px;
+        font-weight: 800;
+    }
+    .flpserviceaccordionpanel p {
+        margin: 0;
+        color: #20202a;
+        font-size: 13px;
+        line-height: 1.55;
+    }
+    .flpserviceaccordionpanel .flpserviceslogos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 14px;
+    }
+    .flphiresection {
+        padding: 34px 0;
+    }
+    .flphiresection::before {
+        display: none;
+    }
+    .flphirecontainer {
+        width: calc(100% - 24px);
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    .flphirevisual {
+        min-height: 238px;
+        justify-self: center;
+        width: min(100%, 360px);
+    }
+    .flphireredblock {
+        left: -12px;
+        width: 52px;
+    }
+    .flphireimage {
+        width: calc(100% - 22px);
+        height: 337px;
+        margin-left: 22px;
+    }
+    .flphirecontent {
+        text-align: center;
+        margin: 0 auto;
+    }
+    .flphirecontent h2 {
+        font-size: 23px;
+    }
+    .flphirecontent h2 small {
+        font-size: 22px;
+    }
+    .flphirecontent p {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 11px;
+    }
+    .flpchoosesection {
+        padding: 30px 0;
+    }
+    .flpchoosecontainer {
+        width: calc(100% - 24px);
+    }
+    .flpchoosehead {
+        margin-bottom: 24px;
+    }
+    .flpchoosehead h2 {
+        font-size: 22px;
+    }
+    .flpchoosebody {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    .flpchoosepoint {
+        grid-template-columns: 58px minmax(0, 1fr);
+        gap: 14px;
+    }
+    .flpchooseicon {
+        width: 58px;
+        height: 58px;
+        font-size: 30px;
+    }
+    .flpchooseicon i {
+        font-size: 30px;
+    }
+    .flpchooseimage {
+        width: min(280px, 100%);
+        height: 248px;
+    }
+    .flpprocesssection {
+        padding: 34px 0 48px;
+    }
+    .flpprocesscontainer {
+        width: calc(100% - 24px);
+    }
+    .flpprocesshead {
+        margin-bottom: 30px;
+    }
+    .flpprocesshead h2 {
+        font-size: 28px;
+    }
+    .flpprocesshead p {
+        font-size: 14px;
+    }
+    .flpprocesscards {
+        grid-template-columns: 1fr;
+        gap: 34px;
+    }
+    .flpprocesscard {
+        min-height: 210px;
+    }
+    .flpawardssection {
+        padding: 30px 0;
+    }
+    .flpawardscontainer {
+        width: calc(100% - 24px);
+    }
+    .flpawardshead,
+    .flpawardscontent {
+        text-align: center;
+    }
+    .flpawardshead h2 {
+        font-size: 25px;
+    }
+    .flpawardshead p {
+        font-size: 12px;
+        line-height: 1.45;
+    }
+    .flpawardsbody {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    .flpawardsvisual {
+        min-height: 238px;
+        justify-content: center;
+    }
+    .flpawardsring {
+        left: -16px;
+        width: 94px;
+        height: 94px;
+        border-width: 20px;
+    }
+    .flpawardsimage {
+        height: 238px;
+        border-radius: 24px;
+    }
+    .flpawardscontent h3 {
+        font-size: 23px;
+    }
+    .flpawardscontent p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .flpawardsgrid {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+    .flpawardsitem {
+        width: min(100%, 280px);
+        min-height: 118px;
+        border-left: 0;
+        border-right: 0;
+    }
+    .flpawardsitem:nth-child(3n + 2),
+    .flpawardsitem:nth-child(even) {
+        border-left: 0;
+        border-right: 0;
+    }
+    .flpcomparesection {
+        padding: 26px 0 30px;
+    }
+    .flpcomparecontainer {
+        width: calc(100% - 24px);
+    }
+    .flpcomparecontainer h2 {
+        font-size: 25px;
+    }
+    .flpcomparetablewrap {
+        overflow-x: auto;
+    }
+    .flpcomparetable {
+        min-width: 640px;
+    }
+    .flpravecontainer {
+        width: calc(100% - 24px);
+    }
+    .flpravesection {
+        padding: 22px 0 28px;
+    }
+    .flpravehead {
+        padding: 28px 14px 34px;
+    }
+    .flpravehead h2 {
+        font-size: 16px;
+    }
+    .flpravehead p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+    .flpraveslide {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        gap: 20px;
+        padding: 0 0 36px;
+    }
+    .flpravecontent {
+        padding-left: 0;
+    }
+    .flpravelogo {
+        font-size: 44px;
+        margin-bottom: 10px;
+    }
+    .flpravebadge {
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+    .flpravetext {
+        max-width: 100%;
+        font-size: 11px;
+        line-height: 1.55;
+    }
+    .flpraveawards {
+        width: calc(100% - 20px);
+        min-height: 58px;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 4px;
+        padding: 8px 12px;
+    }
+    .flpraveawards span {
+        font-size: 8px;
+    }
+    .flpraveawards i {
+        font-size: 18px;
+    }
+    .flpravestats {
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+    .flpravestat {
+        min-height: 86px;
+    }
+    .flpravestat+.flpravestat {
+        border-left: 0;
+        border-top: 1px solid #000000;
+    }
+    .flpravestat strong {
+        font-size: 25px;
+    }
+    .flpraveapps {
+        gap: 8px;
+    }
+    .flpraveappbtn {
+        min-width: 0;
+    }
+    .flpraveappbtn img {
+        height: 38px;
+    }
+    .flpravevisual {
+        min-height: 220px;
+        justify-content: center;
+    }
+    .flpravevisual::before {
+        right: 42px;
+        top: 40px;
+        width: 25px;
+        height: 38px;
+    }
+    .flpraveimage {
+        width: min(100%, 320px);
+    }
+    .flpravedots {
+        right: 50%;
+        bottom: 6px;
+        transform: translateX(50%);
+    }
+    .flpravearrow {
+        top: auto;
+        bottom: 0;
+        width: 34px;
+        height: 34px;
+        transform: none;
+    }
+    .flpravearrow:hover,
+    .flpravearrow:focus-visible {
+        transform: scale(1.05);
+    }
+    .flpravearrow i {
+        font-size: 14px;
+    }
+    .flpravearrowprev {
+        left: 8px;
+    }
+    .flpravearrownext {
+        right: 8px;
+    }
+    .flpclientscontainer {
+        width: calc(100% - 24px);
+    }
+    .flpclientssection {
+        padding: 24px 0 28px;
+    }
+    .flpclientshead {
+        margin-bottom: 16px;
+    }
+    .flpclientshead h2 {
+        font-size: 26px;
+    }
+    .flpclientshead p {
+        font-size: 11px;
+        line-height: 1.45;
+    }
+    .flpclientshead p br {
+        display: none;
+    }
+    .flpclientsgallery {
+        width: 100%;
+        overflow-x: hidden;
+        padding-bottom: 4px;
+    }
+    .flpclientsimage {
+        width: 100%;
+        min-width: 0;
+    }
+    .flpstartupcontainer {
+        width: calc(100% - 24px);
+    }
+    .flpstartupsection {
+        min-height: 340px;
+        padding: 38px 0 38px;
+    }
+    .flpstartupsection::before {
+        background-position: center bottom;
+        background-size: cover;
+    }
+    .flpstartuphead {
+        margin-bottom: 26px;
+    }
+    .flpstartuphead h2 {
+        font-size: 27px;
+        line-height: 1.22;
+    }
+    .flpstartuphead p {
+        font-size: 15px;
+    }
+    .flpstartupmarqueewrap {
+        gap: 24px;
+    }
+    .flpstartupmarquee {
+        -webkit-mask-image: linear-gradient(90deg, transparent, #000000 5%, #000000 95%, transparent);
+        mask-image: linear-gradient(90deg, transparent, #000000 5%, #000000 95%, transparent);
+    }
+    .flpstartuplogotrack {
+        gap: 34px;
+        animation-duration: 40s;
+    }
+    .flpstartupmarqueetwo .flpstartuplogotrack {
+        animation-duration: 44s;
+    }
+    .flpstartuplogo {
+        width: 160px;
+        min-width: 160px;
+        min-height: 64px;
+        font-size: 19px;
+    }
+    .flpstartuplogo img {
+        height: 50px;
+    }
+    .flpstartuplogoadcb {
+        font-size: 30px;
+    }
+    .flpstartuplogoadcb::after {
+        width: 34px;
+        height: 34px;
+    }
+    .flpstartuplogomas::before {
+        font-size: 45px;
+    }
+    .flpstartuplogodut {
+        font-size: 34px;
+    }
+    .flpstartuplogoabudhabi::before {
+        width: 90px;
+    }
+    .flpfaqcontainer {
+        width: calc(100% - 24px);
+    }
+    .flpfaqsection {
+        padding: 28px 0;
+    }
+    .flpfaqcontainer h2 {
+        margin-bottom: 28px;
+        font-size: 26px;
+        line-height: 1.18;
+    }
+    .flpfaqgrid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+    .flpfaqquestion {
+        min-height: 70px;
+        grid-template-columns: 28px minmax(0, 1fr) 16px;
+        gap: 12px;
+        padding: 14px 14px;
+    }
+    .flpfaqicon {
+        width: 22px;
+        height: 22px;
+        font-size: 12px;
+    }
+    .flpfaqquestion strong {
+        font-size: 12px;
+    }
+    .flpfaqanswer p {
+        padding-inline: 54px 22px;
+        font-size: 11px;
+    }
+    .flptestimonialcontainer {
+        width: calc(100% - 24px);
+    }
+    .flptestimonialsection {
+        padding: 4px 0 24px;
+    }
+    .flptestimonialcontainer h2 {
+        margin-bottom: 42px;
+        font-size: 25px;
+    }
+    .flptestimonialcontainer h2::after {
+        bottom: -20px;
+        width: 220px;
+        height: 7px;
+    }
+    .flptestimonialslider {
+        padding-bottom: 52px;
+    }
+    .flptestimonialtrack {
+        gap: 0;
+    }
+    .flptestimonialcard {
+        flex-basis: 100%;
+        padding: 22px 18px 76px;
+    }
+    .flptestimoniallogo {
+        min-height: 50px;
+        margin-bottom: 18px;
+        font-size: 23px;
+    }
+    img.app-owner {
+        width: min(100%, 180px);
+    }
+    img.clint-img {
+        width: 76px !important;
+        height: 76px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    .flptestimoniallogocareem {
+        font-size: 32px;
+    }
+    .flptestimonialcard p {
+        font-size: 12px;
+    }
+    .flptestimonialprofile strong {
+        font-size: 16px;
+    }
+    .flptestimonialprofile em {
+        font-size: 13px;
+    }
+    .flptestimonialdots {
+        margin-top: 54px;
+    }
+    .flpconnectcontainer {
+        width: calc(100% - 24px);
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    .flpconnectsection {
+        padding: 28px 0 34px;
+    }
+    .flpconnectvisual {
+        min-height: 300px;
+    }
+    .flpconnectcircle {
+        inset: 38px 22px;
+    }
+    .flpconnectcard {
+        min-width: min(100%, 228px);
+        padding: 12px 12px 12px 62px;
+    }
+    .flpconnectcard strong {
+        font-size: 19px;
+    }
+    .flpconnectcardtalabat {
+        left: 14px;
+        top: 38px;
+    }
+    .flpconnectcardtubi {
+        right: 10px;
+        top: 126px;
+    }
+    .flpconnectcardbinghatti {
+        left: 14px;
+        top: 210px;
+    }
+    .flpconnectcardmas {
+        right: 10px;
+        top: 302px;
+    }
+    .flpconnectcarddubizzle {
+        left: 14px;
+        bottom: 80px;
+    }
+    .flpconnectcardbitaksi {
+        right: 10px;
+        bottom: 20px;
+    }
+    .flpconnectform {
+        padding: 24px 18px;
+        border-radius: 24px;
+    }
+    .flpconnectfields {
+        grid-template-columns: 1fr;
+    }
+    .flpconnectform h2 {
+        font-size: 22px;
+    }
+    .flpfootercontainer {
+        width: calc(100% - 24px);
+    }
+    .flpfootertopinner {
+        min-height: 150px;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 18px;
+    }
+    .flpfootercontactcard {
+        grid-template-columns: 48px auto;
+    }
+    .flpfootercontactcard span {
+        width: 42px;
+        height: 42px;
+        font-size: 22px;
+    }
+    .flpfootercontactcard strong {
+        font-size: 18px;
+    }
+    .flpfootermain {
+        padding: 28px 0 26px;
+    }
+    .flpfootergrid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    .flpfooterlogo {
+        width: 170px;
+        margin-bottom: 18px;
+    }
+    .flpfooterlogo img {
+        width: 170px;
+    }
+    .flpfooterlinks h4,
+    .flpfootersocial h4 {
+        margin-top: 12px;
+    }
+    .flpfooterbottom {
+        min-height: 48px;
+        font-size: 11px;
+    }
+    .flpfooterstickycta {
+        min-height: 82px;
+        grid-template-columns: 1fr;
+        gap: 9px;
+        padding: 10px 74px 10px 14px;
+    }
+    .flpfooterstickytext {
+        justify-self: start;
+    }
+    .flpfooterstickytext strong {
+        font-size: 12px;
+    }
+    .flpfooterstickytext span {
+        font-size: 10px;
+    }
+    .flpfooterstickybtn {
+        justify-self: start;
+        min-height: 34px;
+        min-width: 102px;
+    }
+    .flpchatwidget {
+        right: 14px;
+        bottom: 16px;
+    }
+    .flpchattoggle {
+        width: 46px;
+        height: 46px;
+        font-size: 25px;
+    }
+    .flpchaticon {
+        width: 24px;
+        height: 19px;
+    }
+    .flpchaticon::after {
+        left: 6px;
+        top: 7px;
+        width: 13px;
+        box-shadow: 0 5px 0 #ff5a35;
+    }
+    .flpchatpanel {
+        right: 0;
+        bottom: 62px;
+        width: min(382px, calc(100vw - 28px));
+        height: min(482px, calc(100vh - 118px));
+    }
+    .flpchatbody {
+        padding: 76px 12px 16px;
+    }
+    .flpchatquickreplies a {
+        max-width: 100%;
+        font-size: 12px;
+        white-space: normal;
+    }
+}
+
+@media (max-width: 319px) {
+    .imdbbiocontainer {
+        width: calc(100% - 20px);
+    }
+}
